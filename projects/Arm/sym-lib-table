@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "BK-82")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/symbols/Arm/BK-82.kicad_sym")(options "")(descr ""))
+)

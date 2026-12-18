@@ -1,0 +1,234 @@
+(footprint "3115FS-23W-B30-A00"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Fan Tubeaxial 230VAC Square - 80mm L x 80mm H Ball 33.0 CFM (0.924m³/min) 2 Wire Leads")
+	(tags "Fan 80mm x 38mm")
+	(property "Reference" "F1"
+		(at -29 -37.5 0)
+		(layer "F.SilkS")
+		(uuid "b3cac147-002d-48e4-921a-d34e4976fe4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "3115FS-23W-B30-A00"
+		(at 0.000001 -2 0)
+		(layer "F.Fab")
+		(uuid "17e66a10-a478-40c4-af11-d0ab1d216aae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "3115FS-23W-B30-A00"
+		(at 1.5 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f731669f-21aa-4a28-8025-d1fc74f78278")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/958/08038FB.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41743844-9329-4800-be4f-29df20e5b102")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Fan 80mm x 38mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b239cce-1533-43de-8476-53474b4e854c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center -35.750001 35.749999)
+		(end -31.450001 35.749999)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "a779c8ba-77bb-450a-95cb-64eb5d5c4950")
+	)
+	(fp_circle
+		(center -35.749999 -35.750001)
+		(end -35.749999 -31.450001)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "8da9d8ee-a64d-4242-855f-8b85511415dc")
+	)
+	(fp_circle
+		(center 35.749999 35.750001)
+		(end 35.749999 31.450001)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "fbd74da3-e63a-44f5-8eaf-6f897eb68ffa")
+	)
+	(fp_circle
+		(center 35.750001 -35.749999)
+		(end 31.450001 -35.749999)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "c74cd7e5-b91d-4872-9512-34b4f651576b")
+	)
+	(fp_poly
+		(pts
+			(xy -40.5 -40.5) (xy 40.5 -40.5) (xy 40.5 40.5) (xy -40.5 40.5)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "87d46bea-0188-47be-95be-5c22f5fae805")
+	)
+	(fp_poly
+		(pts
+			(xy 21.615204 -38.324704) (xy 22.762863 -37.654375) (xy 23.889754 -36.949691) (xy 24.994849 -36.21129)
+			(xy 26.077135 -35.43985) (xy 27.13563 -34.636071) (xy 28.169365 -33.800693) (xy 29.177397 -32.934473)
+			(xy 30.158806 -32.038201) (xy 31.112697 -31.112698) (xy 32.038201 -30.158808) (xy 32.934472 -29.177396)
+			(xy 33.800693 -28.169365) (xy 34.636074 -27.135629) (xy 35.43985 -26.077136) (xy 36.211289 -24.994849)
+			(xy 36.94969 -23.889755) (xy 37.654375 -22.762865) (xy 38.324705 -21.615204) (xy 38.5 -21.293123)
+			(xy 38.500001 21.293123) (xy 38.324704 21.615204) (xy 37.654375 22.762863) (xy 36.949691 23.889754)
+			(xy 36.21129 24.994849) (xy 35.43985 26.077135) (xy 34.636071 27.13563) (xy 33.800693 28.169365)
+			(xy 32.934473 29.177397) (xy 32.038201 30.158806) (xy 31.112698 31.112697) (xy 30.158808 32.038201)
+			(xy 29.177396 32.934472) (xy 28.169365 33.800693) (xy 27.135629 34.636074) (xy 26.077136 35.43985)
+			(xy 24.994849 36.211289) (xy 23.889755 36.94969) (xy 22.762865 37.654375) (xy 21.615204 38.324705)
+			(xy 21.293123 38.5) (xy -21.293123 38.500001) (xy -21.615204 38.324704) (xy -22.762863 37.654375)
+			(xy -23.889754 36.949691) (xy -24.994849 36.21129) (xy -26.077135 35.43985) (xy -27.13563 34.636071)
+			(xy -28.169365 33.800693) (xy -29.177397 32.934473) (xy -30.158806 32.038201) (xy -31.112697 31.112698)
+			(xy -32.038201 30.158808) (xy -32.934472 29.177396) (xy -33.800693 28.169365) (xy -34.636074 27.135629)
+			(xy -35.43985 26.077136) (xy -36.211289 24.994849) (xy -36.94969 23.889755) (xy -37.654375 22.762865)
+			(xy -38.324705 21.615204) (xy -38.5 21.293123) (xy -38.500001 -21.293123) (xy -38.324704 -21.615204)
+			(xy -37.654375 -22.762863) (xy -36.949691 -23.889754) (xy -36.21129 -24.994849) (xy -35.43985 -26.077135)
+			(xy -34.636071 -27.13563) (xy -33.800693 -28.169365) (xy -32.934473 -29.177397) (xy -32.038201 -30.158806)
+			(xy -31.112698 -31.112697) (xy -30.158808 -32.038201) (xy -29.177396 -32.934472) (xy -28.169365 -33.800693)
+			(xy -27.135629 -34.636074) (xy -26.077136 -35.43985) (xy -24.994849 -36.211289) (xy -23.889755 -36.94969)
+			(xy -22.762865 -37.654375) (xy -21.615204 -38.324705) (xy -21.293123 -38.5) (xy 21.293123 -38.500001)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "523ad3d7-eaac-49ab-ae8d-f2dbe68245bc")
+	)
+	(fp_poly
+		(pts
+			(xy -40.999999 -40.999999) (xy 40.999999 -40.999999) (xy 40.999999 40.999999) (xy -40.999999 40.999999)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "969c258c-f705-4d44-9474-ee4d035722c6")
+	)
+	(pad "1" thru_hole circle
+		(at -35.75 -35.75 270)
+		(size 8 8)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "784464ea-884f-46cb-a17f-a9350c299bbd")
+	)
+	(pad "2" thru_hole circle
+		(at 35.75 -35.75 180)
+		(size 8 8)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "beecbcd2-4d34-4942-85d2-cba7cf75a72d")
+	)
+	(pad "3" thru_hole circle
+		(at 35.75 35.75 90)
+		(size 8 8)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "2cd0a01c-dbdf-4d3e-a193-99b260afbb1e")
+	)
+	(pad "4" thru_hole circle
+		(at -35.75 35.75)
+		(size 8 8)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "f441acab-7326-488e-8d6c-494ecea2f6d0")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/Arm/3115fs.stp"
+		(opacity 0.0000)
+		(offset
+			(xyz 0 0 47)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 -90)
+		)
+	)
+)

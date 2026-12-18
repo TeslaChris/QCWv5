@@ -1,0 +1,238 @@
+(footprint "C_Disc_D16.0mm_W5.0mm_P10.00mm"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "C, Disc series, Radial, pin pitch=12.00mm, diameter*width=24.0*10.0mm^2")
+	(tags "C Disc series Radial pin pitch 12.00mm  diameter 24.0mm width 5.0mm Capacitor")
+	(property "Reference" "REF**"
+		(at -0.000003 -3.750004 0)
+		(layer "F.SilkS")
+		(uuid "68ef98d5-1a8c-457b-a71b-6029707c5bc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "10n 20kV Y5V"
+		(at 0.000001 3.749998 0)
+		(layer "F.Fab")
+		(uuid "9341e41f-0b24-4b4d-9a4f-a075d005cb5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(at -5.000001 -0.000003 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea25405b-0dde-4983-8edb-67f82ac141df")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -5.000001 -0.000003 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3e1dae9-b256-4cda-9195-17e899085bae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Unpolarized capacitor"
+		(at -5.000001 -0.000003 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ecc2cd0-94a7-4ee6-ba07-f5351480ea88")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -12.000002 5.499996)
+		(end 11.999999 5.500001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5b171b3-dfb3-4ed9-8b39-8bf9dd064f49")
+	)
+	(fp_line
+		(start -11.999999 -5.500001)
+		(end -11.999999 5.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "076cb41a-5f91-453d-8080-38e6de1f85b5")
+	)
+	(fp_line
+		(start -11.999999 -5.500001)
+		(end 12.000002 -5.499996)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba5d8c30-8bf6-4df2-81be-df5e7241057a")
+	)
+	(fp_line
+		(start 12.000002 -5.499996)
+		(end 12 5.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7c30f74-7b20-4cb2-9f34-9d8ae4841a85")
+	)
+	(fp_line
+		(start -12.300005 5.799997)
+		(end 12.35 5.799998)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "acb82af5-e53e-4b05-bebf-22f40754cb79")
+	)
+	(fp_line
+		(start -12.3 -5.75)
+		(end -12.300005 5.799997)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "269f53cd-a67f-4b50-b912-10665fa8d0a5")
+	)
+	(fp_line
+		(start 12.349999 5.8)
+		(end 12.35 -5.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6c0677a-0d5a-4899-8c3f-9f27faa50c90")
+	)
+	(fp_line
+		(start 12.35 -5.75)
+		(end -12.3 -5.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "26c9c8de-fd95-4674-8d68-2e41bdd87631")
+	)
+	(fp_line
+		(start -11.700001 -5.25)
+		(end -11.699999 5.250001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffb607ed-01a4-4a14-a531-731525ff9941")
+	)
+	(fp_line
+		(start -11.699999 5.250001)
+		(end 11.699996 5.249998)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fcc2446f-2d4b-4f53-9358-1e2b3f221cdd")
+	)
+	(fp_line
+		(start 11.699996 5.249998)
+		(end 11.700001 -5.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d8cac15-0081-44bb-9e90-89f55270315e")
+	)
+	(fp_line
+		(start 11.699998 -5.250001)
+		(end -11.700001 -5.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d4f7cb44-9762-4a02-b825-7a4c4f3ee4cd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.000001 -0.000002 0)
+		(layer "F.Fab")
+		(uuid "d5b5a269-85a4-4dbb-ad54-00cb4359419c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -6 -2.500002)
+		(size 2.8 2.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "9bc113d5-e23b-4f1c-8302-5008b9a92985")
+	)
+	(pad "2" thru_hole circle
+		(at 6 2.500002)
+		(size 2.8 2.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "156fd80f-bb8e-45c6-9751-a4d67683caa4")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/Arm/cdisk_p10x4_d17_th5-5.stp"
+		(offset
+			(xyz 0 0 1)
+		)
+		(scale
+			(xyz 1.2 1.2 1.2)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

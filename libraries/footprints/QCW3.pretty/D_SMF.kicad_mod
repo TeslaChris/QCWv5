@@ -1,0 +1,276 @@
+(footprint "D_SMF"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Diode SMF (DO-219AB), http://www.vishay.com/docs/95572/smf_do-219ab.pdf")
+	(tags "Diode SMF (DO-214AB)")
+	(property "Reference" "REF**"
+		(at 0 1.9 0)
+		(layer "F.SilkS")
+		(uuid "ebe57ab7-9bf9-4c95-aada-0a44c8cbc70d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SMF15CA"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "b5f293e8-079d-4bf3-a521-e579583b8a5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Diode_SMD:D_SMF"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "363fe91c-fbe0-450d-afc3-025f986e6e8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.vishay.com/doc?85881"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "501e51c2-0b8a-453c-ad5e-34e5235b74c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "200W unidirectional Transil Transient Voltage Suppressor, 15Vrwm, SMF"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9bbf47f6-e5f1-4316-b15c-78aee91d4392")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.36 -1.01)
+		(end -2.36 1.01)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b08d9e4a-455b-47d9-93a6-acaec6cf52fb")
+	)
+	(fp_line
+		(start -2.36 -1.01)
+		(end 1.400002 -1.009998)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e29d414-b0f8-44d2-8f3d-e3c09ceb3bfb")
+	)
+	(fp_line
+		(start -2.36 1.01)
+		(end 1.400002 1.009998)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51df144a-c763-4773-b182-6c8a9483e61d")
+	)
+	(fp_line
+		(start -2.35 -1.15)
+		(end 2.35 -1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e7cb59d-6a38-4059-a543-9a838ac86274")
+	)
+	(fp_line
+		(start -2.35 1.15)
+		(end -2.35 -1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "33d16a1c-0114-46e0-85f2-08ba59106409")
+	)
+	(fp_line
+		(start 2.35 -1.15)
+		(end 2.35 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99d266ed-4f93-4051-974a-acfd2fb05e64")
+	)
+	(fp_line
+		(start 2.35 1.15)
+		(end -2.35 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db9cb752-8168-41ef-a560-8f667e867db3")
+	)
+	(fp_line
+		(start -1.400001 0.9)
+		(end -1.399999 -0.899998)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9172890-5095-4147-b7be-f2e9981992cf")
+	)
+	(fp_line
+		(start -0.3 0)
+		(end -0.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "989a9aed-9cc2-4c23-bd27-910ea2e867f2")
+	)
+	(fp_line
+		(start -0.3 0)
+		(end 0.299999 -0.400001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6fae17c4-69e3-4d3f-ab17-9b195ed39d38")
+	)
+	(fp_line
+		(start -0.299997 -0.399997)
+		(end -0.299999 0.400001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c20acd1c-c975-4856-94ec-e4708159a382")
+	)
+	(fp_line
+		(start -0.299997 0.001019)
+		(end 0.299997 0.399997)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "80b7bd26-fb0a-420d-b976-b82f889866dc")
+	)
+	(fp_line
+		(start 0.299997 0.399997)
+		(end 0.299999 -0.400001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "73a8924e-0cdd-42c2-be29-f48ded39c0b8")
+	)
+	(fp_line
+		(start 0.3 0)
+		(end 0.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7dd0ce28-6050-4847-8d5a-604a6e71cb2c")
+	)
+	(fp_line
+		(start 1.399999 0.899998)
+		(end -1.400001 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "88050e8b-f029-487d-ad5f-b3c7508f4ae0")
+	)
+	(fp_line
+		(start 1.400001 -0.9)
+		(end -1.399999 -0.899998)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54f83da9-fb15-453f-9141-d11904cff419")
+	)
+	(fp_line
+		(start 1.400001 -0.9)
+		(end 1.399999 0.899998)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a94199f-f075-4ac7-9e80-c96b53b746e1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2 0)
+		(layer "F.Fab")
+		(uuid "7ccd531b-72ca-4214-bcc5-817ffacd3ee9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.449998 0)
+		(size 1.3 1.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.1923076923)
+		(uuid "b17dd8e6-7545-4658-8976-f02e9e0e47c1")
+	)
+	(pad "2" smd roundrect
+		(at 1.449998 0)
+		(size 1.3 1.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.1923076923)
+		(uuid "1679b328-c081-440b-bf47-9f2ed98f3ab7")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMF.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

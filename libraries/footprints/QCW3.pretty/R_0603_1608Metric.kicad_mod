@@ -1,0 +1,206 @@
+(footprint "R_0603_1608Metric"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0.264 2.052 0)
+		(layer "F.SilkS")
+		(uuid "beb6474a-47ff-43b3-8cfb-26d0e4ed62fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "33R 1% 0603"
+		(at 0 1.43 360)
+		(layer "F.Fab")
+		(uuid "0b8a07b1-1c7e-4016-bd50-e39b4d1d2400")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6a7d37e-68a2-4152-9b63-a98fe67d35c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dc654752-cb49-4752-be9c-f050e5a4394f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Resistor"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22a792c8-3d2b-486f-93bb-9c488c03c6ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_bom dnp)
+	(fp_line
+		(start -0.237258 0.5225)
+		(end 0.237258 0.5225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e8e6b559-9fa6-4ba5-b574-0d7b18e22d31")
+	)
+	(fp_line
+		(start -0.237258 -0.5225)
+		(end 0.237258 -0.5225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "628150a6-dce5-46e1-8eae-5fd457727101")
+	)
+	(fp_line
+		(start 1.480001 0.729999)
+		(end -1.480001 0.729999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "be90b356-3f80-4d48-944d-cae1f5f18e1d")
+	)
+	(fp_line
+		(start 1.480001 -0.729999)
+		(end 1.480001 0.729999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3be3e4f-0b56-4539-a357-5d738493590b")
+	)
+	(fp_line
+		(start -1.480001 0.729999)
+		(end -1.480001 -0.729999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d1d4b0d4-0052-4d8d-8947-2cdd27c9035e")
+	)
+	(fp_line
+		(start -1.480001 -0.729999)
+		(end 1.480001 -0.729999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dda741a7-90d9-477e-8fdf-6909b4a10814")
+	)
+	(fp_line
+		(start 0.8 0.412501)
+		(end -0.799999 0.412501)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "daa5c2d2-6164-4fc5-a5c0-829a329aa179")
+	)
+	(fp_line
+		(start 0.799999 -0.412501)
+		(end 0.8 0.412501)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "07d38e5c-7fda-4045-aea4-d92eef40f661")
+	)
+	(fp_line
+		(start -0.799999 0.412501)
+		(end -0.8 -0.412501)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eee780af-6fa5-4a7d-997b-01d3f1a083a4")
+	)
+	(fp_line
+		(start -0.8 -0.412501)
+		(end 0.799999 -0.412501)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d595e72-da1b-45bc-9782-02d00f0c1094")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 360)
+		(layer "F.Fab")
+		(uuid "ce01dc9a-3e07-4b9e-b669-e439182ec96b")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.825 0 180)
+		(size 0.8 0.95)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "8b815e7e-4d53-4166-aeac-80f00c89cf3a")
+	)
+	(pad "2" smd roundrect
+		(at 0.825 0 180)
+		(size 0.8 0.95)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "b9d3b824-68c2-45d4-ad99-7373160e009b")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,225 @@
+(footprint "LICC4-22"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.000003 -18.200002 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "91679167-2f2d-4ed7-842f-9c4a864f88a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LICC4-22-TL"
+		(at 0.000001 -16.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cace53f4-d926-4942-9adb-afbec09cc554")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Gaps:LICC4-22"
+		(at 0 -17.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1ee77e5-6b77-4078-862b-3ac94d1b38a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.digikey.ch/de/products/detail/panduit-corp/LICC4-22TP-TL/21676577"
+		(at 0 -0.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a6fab9d-f848-4072-9e17-fe7134577bb2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mounting Hole with connection"
+		(at 0 -0.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e4089ae-ce5b-4fa8-a0eb-f7b9f9453074")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.3 -24.3)
+		(end 5.299999 -24.300001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01ee684c-8d05-4cd6-b06d-8f47a5947a4b")
+	)
+	(fp_line
+		(start -5.3 6.3)
+		(end -5.3 -24.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35ca08c7-d86a-46a5-9cae-fa42af2bcd63")
+	)
+	(fp_line
+		(start 5.299999 -24.300001)
+		(end 5.300001 6.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b2f7d89e-a63b-4ac8-b703-2d01b4c4d687")
+	)
+	(fp_line
+		(start 5.300001 6.3)
+		(end -5.3 6.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "28ed1e2c-7359-418c-9fc3-8eacd1fd9a17")
+	)
+	(fp_line
+		(start -4.999999 -23.999999)
+		(end -4.999999 6.000001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aa1bf9cf-967e-4678-8177-0c1da94a2f01")
+	)
+	(fp_line
+		(start -4.999999 6.000001)
+		(end 4.999999 5.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fab31254-b8e6-404b-b8a8-27118ef72964")
+	)
+	(fp_line
+		(start 4.999999 5.999999)
+		(end 5 -24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c991600-1393-405d-a22d-e2da004e00e4")
+	)
+	(fp_line
+		(start 5 -24)
+		(end -4.999999 -23.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8bc56d6d-71be-4c53-8c36-43151019eb24")
+	)
+	(fp_line
+		(start -4.999999 -23.999999)
+		(end 5 -24)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac228646-6268-4be5-a0de-ad80a8595f9e")
+	)
+	(fp_line
+		(start -4.999998 6.000003)
+		(end -4.999999 -23.999999)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "befa8ab1-6c32-4a41-bc40-e1bd87f7027e")
+	)
+	(fp_line
+		(start 5 -24)
+		(end 5 6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "68159921-0669-47f5-b82d-d11d72548753")
+	)
+	(fp_line
+		(start 5 6)
+		(end -4.999998 6.000003)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "06a27227-d460-4bd1-baf2-e99aa32c2d05")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -15.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cbcda355-2309-4f84-ae28-eee6ba8920cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.000001 -18)
+		(size 10 30)
+		(drill 6
+			(offset 0 9)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.02525252525)
+		(solder_mask_margin 0.102)
+		(uuid "8395826d-2863-4259-93a3-ad8863b11c52")
+	)
+	(model "${KIPRJMOD}/../../mechanical/LICC/Unnamed1-LICC001.step"
+		(offset
+			(xyz 5 23.9 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

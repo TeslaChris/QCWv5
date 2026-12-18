@@ -1,0 +1,206 @@
+(footprint "R_1206_3216Metric"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0 -1.82 0)
+		(layer "F.SilkS")
+		(uuid "942e91e9-1053-4fef-8915-b0cc50464fee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "10M OHM 5% 1/4W 1206"
+		(at 0 1.82 0)
+		(layer "F.Fab")
+		(uuid "244d0b38-3c59-4a4e-978e-c8e7d1d78834")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19ab70e7-a608-4c58-a0a5-7c0ac3a1e515")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87356869-ac58-49f5-9d33-5ca80c3425c7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Resistor"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29130204-6080-4907-91b1-557f6ced2bf2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.727064 0.91)
+		(end 0.727065 0.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52161ea3-f334-46be-a2b2-294b235791ed")
+	)
+	(fp_line
+		(start -0.727065 -0.91)
+		(end 0.727064 -0.91)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "32fde66d-27e9-4120-8e8a-5f6f704f4ddf")
+	)
+	(fp_line
+		(start 2.28 1.12)
+		(end -2.279999 1.120001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "77088014-162b-480c-91fe-d53701401979")
+	)
+	(fp_line
+		(start 2.279999 -1.120001)
+		(end 2.28 1.12)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "de35877b-b3a5-49af-87cf-cbae382a0e38")
+	)
+	(fp_line
+		(start -2.279999 1.120001)
+		(end -2.28 -1.12)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2c19b7dc-4a7e-450d-a53c-d9f7b1339d07")
+	)
+	(fp_line
+		(start -2.28 -1.12)
+		(end 2.279999 -1.120001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7ab6a9d8-fb94-4f80-9eaf-acb73941a065")
+	)
+	(fp_line
+		(start 1.600002 -0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6796e2b8-31bf-4a05-88e8-d47d50f33b32")
+	)
+	(fp_line
+		(start 1.6 0.8)
+		(end -1.600002 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60dc0b72-5cf9-4de6-b72f-d8ebc9fc579b")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end 1.600002 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57dbe8e6-fd2d-4424-a6ad-f210d5733b91")
+	)
+	(fp_line
+		(start -1.600002 0.8)
+		(end -1.6 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1edb406-01bc-4225-a957-540d5d4daa55")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "43e3407f-26db-43cd-b4bb-8aedc447d3f9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.462501 0 180)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "92e64008-ff89-4b3e-8836-15d693b1f4e0")
+	)
+	(pad "2" smd roundrect
+		(at 1.462501 0 180)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "40add5a3-0f70-4eef-a618-918c58c95b8d")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

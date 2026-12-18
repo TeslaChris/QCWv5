@@ -1,0 +1,34 @@
+Drill report for QCW.kicad_pcb
+Created on 2025-01-12T22:00:14+0100
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'QCW-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0,300mm  0,0118"  (117 holes)
+    T2  0,800mm  0,0315"  (4 holes)
+    T3  1,000mm  0,0394"  (14 holes)
+    T4  1,200mm  0,0472"  (12 holes)
+    T5  1,400mm  0,0551"  (4 holes)
+    T6  1,450mm  0,0571"  (4 holes)
+    T7  1,500mm  0,0591"  (8 holes)  (with 2 slots)
+    T8  1,600mm  0,0630"  (8 holes)
+    T9  1,800mm  0,0709"  (7 holes)  (with 4 slots)
+    T10  1,850mm  0,0728"  (8 holes)
+
+    Total plated holes count 186
+
+
+Drill file 'QCW-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2,845mm  0,1120"  (2 holes)
+    T2  3,250mm  0,1280"  (4 holes)
+    T3  4,300mm  0,1693"  (2 holes)
+
+    Total unplated holes count 8

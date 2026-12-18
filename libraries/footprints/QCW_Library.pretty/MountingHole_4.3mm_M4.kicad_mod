@@ -1,0 +1,111 @@
+(footprint "MountingHole_4.3mm_M4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Mounting Hole 4.3mm, no annular, M4")
+	(tags "mounting hole 4.3mm no annular m4")
+	(property "Reference" "REF**"
+		(at 5 -3.838 0)
+		(layer "F.SilkS")
+		(uuid "4e159edc-cea1-4635-93e9-b22950dc1c1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "aa70e5a1-f8b8-4569-87fe-42b700dd6e78")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "efef3c07-8e5d-4377-a0aa-61401244a50b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "882d915e-7096-4996-bdc9-72968604733b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mounting Hole without connection"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3edf75eb-ab8b-490a-ab05-2b7f1e33934b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 0 0)
+		(end 4.3 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill none)
+		(layer "Cmts.User")
+		(uuid "f9b45357-4b05-40cf-ae17-c2c9957c63f1")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.55 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "39e38c16-9963-46c7-8e42-404557fc0112")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a36db217-6ab1-4a8e-9388-d3ea61eb376a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.3 3.3)
+		(drill 3.25)
+		(layers "F&B.Cu" "*.Mask")
+		(clearance 4)
+		(uuid "e6f815f4-879c-48ca-95a1-106786e5f832")
+	)
+)

@@ -1,0 +1,293 @@
+(footprint "RV_Disc_D12mm_W5.4mm_P7.5mm"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Varistor, diameter 12mm, width 5.4mm, pitch 7.5mm")
+	(tags "varistor SIOV")
+	(property "Reference" "REF**"
+		(at 3.74535 1.039534 0)
+		(layer "F.SilkS")
+		(uuid "0c2e40f1-614a-4ef3-9b8a-9c880d2766d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "B72210S2321K101"
+		(at 3.75 -2.5 0)
+		(layer "F.Fab")
+		(uuid "e6e353d5-384e-4981-a0be-cd9ab0136963")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Varistor:RV_Disc_D12mm_W5.4mm_P7.5mm"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15f83bca-23f3-4c4a-bd0f-351b86e6738d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcc672fa-04fb-4360-89c5-b939cdcc4476")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Voltage dependent resistor"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63f8f421-89c8-46ad-b143-8ae03621a4c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Name" "kicad_builtin_varistor"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "693374e2-fd2d-468e-af25-174eab92c8bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Device" "SUBCKT"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ecabcbc-6dc9-42c4-bf2c-6b5fbeedb236")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Pins" "1=A 2=B"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78b9d6d5-866b-4347-800f-e0c60a12327d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Params" "threshold=1k"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31e462a1-9cf9-4ef2-986d-6c895973a589")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Sim.Library" "${KICAD7_SYMBOL_DIR}/Simulation_SPICE.sp"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af2d9bbb-e86d-47d2-9ef6-3df28c7bcd9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 9.709883 -1.660466)
+		(end 9.709883 3.739534)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93e90f0d-eaa9-4ed5-b8d9-b4612ab80571")
+	)
+	(fp_line
+		(start -2.290117 3.739534)
+		(end 9.709883 3.739534)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82958928-0d96-4292-8ff1-37b62da1d657")
+	)
+	(fp_line
+		(start -2.290117 -1.660466)
+		(end 9.709883 -1.660466)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "08882fbf-9174-498c-94e7-d6734069b581")
+	)
+	(fp_line
+		(start -2.290117 -1.660466)
+		(end -2.290117 3.739534)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b6a184c-4ed4-46bf-9e61-f28a7a09a1da")
+	)
+	(fp_line
+		(start 10 -1.910466)
+		(end 10 3.989534)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb4ffcf3-103b-41d2-ba8e-4fc0d6211f94")
+	)
+	(fp_line
+		(start -2.5093 3.989534)
+		(end 9.9907 3.989534)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2d21c668-561f-4233-a896-2bc014d0adae")
+	)
+	(fp_line
+		(start -2.5093 -1.910466)
+		(end 9.9907 -1.910466)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a8d48b92-6b42-44b9-a684-927794d8dd90")
+	)
+	(fp_line
+		(start -2.5093 -1.910466)
+		(end -2.5093 3.989534)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "54d9bdde-0f23-4d74-84b3-f30940a2931a")
+	)
+	(fp_line
+		(start 9.709883 -1.660466)
+		(end 9.709883 3.739534)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5bbfc830-c507-4100-bc8b-30db0ade6834")
+	)
+	(fp_line
+		(start -2.290117 3.739534)
+		(end 9.709883 3.739534)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1618e445-7894-432e-abee-a300840ad2b5")
+	)
+	(fp_line
+		(start -2.290117 -1.660466)
+		(end 9.709883 -1.660466)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9db56bab-34bc-4d64-8921-c67d46c7a637")
+	)
+	(fp_line
+		(start -2.290117 -1.660466)
+		(end -2.290117 3.739534)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "10aca9fd-269f-4343-b170-794a44867e66")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 1.2 0)
+		(layer "F.Fab")
+		(uuid "938e3dda-7b0d-4f4a-b84f-9ea0a45b1873")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0 180)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d93401ac-762f-4eb2-b9d1-0a381e733106")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 2.1 180)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "36eb1a9b-5469-4525-b35a-656fa1698eeb")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/s10k275e2.step"
+		(offset
+			(xyz 3.8 -1 7.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

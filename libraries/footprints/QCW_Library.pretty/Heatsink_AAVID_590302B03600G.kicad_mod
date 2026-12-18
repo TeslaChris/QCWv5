@@ -1,0 +1,220 @@
+(footprint "Heatsink_AAVID_590302B03600G"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(locked yes)
+	(layer "F.Cu")
+	(descr "Heatsink, 25.4x25.4x42.54mm, TO-220, https://www.boydcorp.com/aavid-datasheets/Board-Level-Cooling-Channel-5903.pdf")
+	(tags "heatsink")
+	(property "Reference" "REF**"
+		(at 10.4 -1 360)
+		(layer "F.SilkS")
+		(uuid "47b98f61-4648-42ad-91df-322b132c7ca5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OMNI-UNI-40-75-D 3x OMNI-UC clips"
+		(at 2.54 27.04 360)
+		(layer "F.Fab")
+		(uuid "046846f0-91c0-48d4-aa24-1a9d4273a838")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Heatsink:Heatsink_AAVID_590302B03600G"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2de7d3c8-64b1-4ab2-80e7-cc1ff3198868")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a33e9e7-4ad7-42e1-92b6-9edd61811c11")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Heatsink with electrical connection, 2 pin"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34849bd3-14b2-4c62-8158-bfedacfc2a5f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole allow_missing_courtyard)
+	(fp_line
+		(start 21 74)
+		(end -21 74)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "11d2520b-48d5-4b4d-91b4-335a8243a7c8")
+	)
+	(fp_line
+		(start 21 -3)
+		(end 21 74)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7460dc3e-924d-4cb3-a365-ca9fdce9964a")
+	)
+	(fp_line
+		(start 5 0)
+		(end 5 70.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b993a2f9-c3d0-4c15-bbce-6d1941edbeed")
+	)
+	(fp_line
+		(start 1.46 0)
+		(end 1.46 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4d4788c1-369f-4294-b04f-0638ac2e2e02")
+	)
+	(fp_line
+		(start -5 0)
+		(end -5 70.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2b321115-e4f4-4982-a77e-f034dea86530")
+	)
+	(fp_line
+		(start -21 74)
+		(end -21 -3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9bfd00c7-567f-487f-b4a5-b763bc34e47d")
+	)
+	(fp_line
+		(start -21 -3)
+		(end 21 -3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "454e0081-d0c6-4029-9940-ceee1ade1e25")
+	)
+	(fp_line
+		(start 20 73)
+		(end -20 73)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3dbb6bfc-7334-4752-8551-179c1518f141")
+	)
+	(fp_line
+		(start 20 -2.03)
+		(end 20 72.97)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "566903bc-e6b8-44d9-bb57-533ae8fbb8dd")
+	)
+	(fp_line
+		(start 20 -2.03)
+		(end -20 -2.03)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "81a5f789-c81d-4914-9116-370980936830")
+	)
+	(fp_line
+		(start -20 -2)
+		(end -20 73)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4bfe7b66-20ba-40fc-a486-5a93c2a6e949")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 12.04 360)
+		(layer "F.Fab")
+		(uuid "680f4f4c-6915-469e-acb0-402e26a48fe6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0 270)
+		(size 5.05 3)
+		(drill oval 3.55 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64379012-151d-4c23-9a83-041e3f88fdc0")
+	)
+	(pad "2" thru_hole oval
+		(at 0 70.94 90)
+		(size 5.05 3)
+		(drill oval 3.55 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7697880a-edc8-4042-b520-53e115d759cc")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/omni-uni-40-75-d.stp"
+		(opacity 0.8000)
+		(offset
+			(xyz -5 -35.5 2.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="83mm"
+    height="83mm"
+    version="1.1"
+    viewBox="-41.5 -41.5 83 83">
+
+    <defs>
+        <!-- Circle + filleted rectangle ABOVE -->
+        <g id="pair_above">
+            <circle cx="0" cy="0" r="2.75"
+                fill="none" stroke="black" stroke-width="0.1mm"/>
+            <g transform="translate(0,18)">
+                <path d="
+                    M -6 -12
+                    L 6 -12
+                    A 1 1 0 0 1 7 -11
+                    L 7 11
+                    A 1 1 0 0 1 6 12
+                    L -6 12
+                    A 1 1 0 0 1 -7 11
+                    L -7 -11
+                    A 1 1 0 0 1 -6 -12
+                    Z
+                "
+                fill="none"
+                stroke="black"
+                stroke-width="0.1mm"/>
+            </g>
+        </g>
+    </defs>
+
+    <!-- Boundary circle -->
+    <circle cx="0" cy="0" r="41.5"
+        fill="none" stroke="black" stroke-width="0.1mm"/>
+
+    <!-- Horizontal array -->
+
+    <!-- Left -->
+    <use xlink:href="#pair_above" transform="translate(-17,0)" />
+
+    <!-- Center (below) -->
+    <use xlink:href="#pair_above" transform="scale(1,-1)" />
+
+    <!-- Right -->
+    <use xlink:href="#pair_above" transform="translate(17,0)" />
+
+</svg>

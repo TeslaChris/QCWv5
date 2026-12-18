@@ -1,0 +1,416 @@
+(footprint "Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "REDCUBE THR with internal through-hole thread WP-THRBU (https://www.we-online.de/katalog/datasheet/74655095.pdf)")
+	(tags "screw terminal thread redcube thr power connector")
+	(property "Reference" "REF**"
+		(at 0 -7.500001 180)
+		(layer "F.SilkS")
+		(uuid "51635dac-058a-46ab-aa13-013b51f39c56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Screw_Terminal_01x01"
+		(at 0 7.500001 180)
+		(layer "F.Fab")
+		(uuid "a492c298-7546-4065-956d-f0599b60a376")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "094f7fb7-7689-4614-ac79-8c73816eb4cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1f705d9-7d1a-4dd2-9025-1996004670dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1692244f-c0ac-427f-99a9-8a9275b11a10")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(fp_line
+		(start -5.2 -2.7)
+		(end -5.200001 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c02e0ef8-3dd7-40e7-afea-a1df34332e7f")
+	)
+	(fp_line
+		(start -5.2 1.7)
+		(end -5.200001 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "97635a4c-2ba6-4d22-ab53-da2c23d1b47b")
+	)
+	(fp_line
+		(start -2.7 -5.200001)
+		(end -1.7 -5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5425585-f663-4677-b58f-b4e6a1638b83")
+	)
+	(fp_line
+		(start -2.7 5.2)
+		(end -1.7 5.200001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27e4c59a-3a9a-405c-b658-ae6e7b836734")
+	)
+	(fp_line
+		(start 1.7 -5.200001)
+		(end 2.7 -5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa846f4f-fd94-4201-ae22-f0f658da9eba")
+	)
+	(fp_line
+		(start 1.7 5.2)
+		(end 2.7 5.200001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b157a074-716f-47b8-8457-f1a9a03bccb1")
+	)
+	(fp_line
+		(start 5.2 -1.7)
+		(end 5.200001 -2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5097526-9aa3-4a8e-b1a6-ca5a8e81182e")
+	)
+	(fp_line
+		(start 5.2 2.7)
+		(end 5.200001 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c6508ac-6c54-40fe-9765-797da93a547c")
+	)
+	(fp_line
+		(start -6.540001 6.54)
+		(end -6.54 -6.540001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f61b3a06-b699-4088-ae7a-8541b1b76138")
+	)
+	(fp_line
+		(start -6.54 -6.540001)
+		(end 6.540001 -6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e18bda6f-9648-4996-9ec6-0071df48c179")
+	)
+	(fp_line
+		(start 6.54 6.540001)
+		(end -6.540001 6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bde38c20-a61a-49d2-a216-50a0a2c83f47")
+	)
+	(fp_line
+		(start 6.540001 -6.54)
+		(end 6.54 6.540001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a18eb334-2e32-4ac4-b002-67c36f97eadf")
+	)
+	(fp_line
+		(start -5.000001 5)
+		(end -5 -5.000001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4991f9f1-54e9-4e3f-ae8a-9627267da57b")
+	)
+	(fp_line
+		(start -5 -5.000001)
+		(end 5.000001 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "100f5324-db79-41e8-8568-4cc58f7e2dfe")
+	)
+	(fp_line
+		(start 5 5.000001)
+		(end -5.000001 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5f291417-49e8-4db1-95a3-6020fabc2f57")
+	)
+	(fp_line
+		(start 5.000001 -5)
+		(end 5 5.000001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "46a47f30-b43a-4b3f-b178-0d7790888a40")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "4d164ce5-85fa-467a-9f6e-e4fe3d87e81a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd circle
+		(at -4.435002 -4.434999)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "9ae5a4af-ef78-4071-a8ed-25c4096a5940")
+	)
+	(pad "" smd circle
+		(at -4.435002 0.000002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "93cb3b15-f544-4759-9a5b-bfa82ba5c7ef")
+	)
+	(pad "" smd circle
+		(at -4.434999 4.435002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "b14ae35d-b334-4ca9-aa2f-0792d9716964")
+	)
+	(pad "" smd circle
+		(at -0.000002 -4.435002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "ca9c2733-b947-4a16-85f0-e7e7a82f0c83")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5.3 5.3)
+		(drill 5.3)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "ba326a32-602c-4c77-90fe-8413bdd311fd")
+	)
+	(pad "" smd circle
+		(at 0.000002 4.435002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "0309d319-4a44-4a5a-a12f-d41fdd9326bb")
+	)
+	(pad "" smd circle
+		(at 4.434999 -4.435002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "5984dc0b-691a-4702-a36e-13a2e8df42b7")
+	)
+	(pad "" smd circle
+		(at 4.435002 -0.000002)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "382160a3-7d2d-48f3-a27c-b5d9ada593da")
+	)
+	(pad "" smd circle
+		(at 4.435002 4.434999)
+		(size 3.1 3.1)
+		(layers "F.Paste")
+		(uuid "dcd4446f-2b10-4f0e-830c-a65d45d7ad37")
+	)
+	(pad "1" thru_hole circle
+		(at -4.435002 -4.434999)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "88a9cfd6-8928-4a7a-a548-3c7313a4e420")
+	)
+	(pad "1" thru_hole circle
+		(at -4.435002 0.000002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "e20f1549-ecce-4b09-921c-613d37ab12a6")
+	)
+	(pad "1" thru_hole circle
+		(at -4.434999 4.435002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "7fee2a13-0138-47b8-8a2e-3f0f9b1d48b6")
+	)
+	(pad "1" thru_hole circle
+		(at -0.000002 -4.435002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "e073ec0b-5d05-4612-9293-dd7f2244108e")
+	)
+	(pad "1" thru_hole circle
+		(at 0.000002 4.435002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "6c714c28-d3d2-4d03-916a-0308fe6e8908")
+	)
+	(pad "1" thru_hole circle
+		(at 4.434999 -4.435002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "8daa01d9-bc53-44a2-adec-2a5e387f84b3")
+	)
+	(pad "1" thru_hole circle
+		(at 4.435002 -0.000002)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "206c6815-33bf-4d1c-8bf4-73e8dfcba343")
+	)
+	(pad "1" thru_hole circle
+		(at 4.435002 4.434999)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "bc3a9dfc-4407-4625-9186-0e6d16cadd01")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/TerminalBlock_Wuerth.3dshapes/Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

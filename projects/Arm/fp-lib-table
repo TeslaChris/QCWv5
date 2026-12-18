@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/footprints/Arm_Library.pretty")(options "")(descr ""))
+  (lib (name "Gaps")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/footprints/Arm_Gaps.pretty")(options "")(descr ""))
+  (lib (name "baseboard")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/footprints/Arm_baseboard.pretty")(options "")(descr ""))
+  (lib (name "Fan")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/footprints/Arm_Fan.pretty")(options "")(descr ""))
+)

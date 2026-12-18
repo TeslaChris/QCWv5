@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="29.000008mm"
+   height="21mm"
+   viewBox="0 0 29.000008 21"
+   version="1.1"
+   id="svg11894"
+   sodipodi:docname="LICC2.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview11896"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     fit-margin-top="1"
+     fit-margin-left="1"
+     fit-margin-right="1"
+     fit-margin-bottom="1"
+     inkscape:zoom="26.169706"
+     inkscape:cx="54.796183"
+     inkscape:cy="39.855243"
+     inkscape:window-width="3840"
+     inkscape:window-height="2088"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g8869"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
+  <defs
+     id="defs11891">
+    <marker
+       style="overflow:visible"
+       id="TriangleStart"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="TriangleStart"
+       markerWidth="5.3244081"
+       markerHeight="6.155385"
+       viewBox="0 0 5.3244081 6.1553851"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9949"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Square"
+       markerWidth="6"
+       markerHeight="6"
+       viewBox="0 0 6 6"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-fill;fill-rule:evenodd;stroke:context-stroke;stroke-width:2"
+         d="M -5,-5 V 5 H 5 V -5 Z"
+         id="path9947" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-35.682755,-64.944828)">
+    <g
+       id="g8869"
+       transform="translate(11.419455,2.495995)">
+      <path
+         id="path5899"
+         style="fill:none;stroke:#000000;stroke-width:0.0222899;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker9949);marker-start:url(#TriangleStart)"
+         d="m 31.001718,82.437688 c 0,-0.07313 0,-0.146266 0,-0.219396 m -3.272668,0.219396 c 0,-0.07313 0,-0.146266 0,-0.219396 m -0.818167,0.219396 c 0.272723,0 0.545444,0 0.818167,0 m -0.818166,-0.219396 c 0,0.07313 0,0.146264 0,0.219396 m -0.818167,-0.219396 c 0.272722,0 0.545444,0 0.818167,0 m 0.818166,0 h 0.818167 v 0.219396 h 0.818167 v -0.219396 h 0.818167 v 0.219396 h 0.818166 m 0,-0.219396 c 0.272724,0 0.545445,0 0.818168,0 0,0.07313 0,0.146264 0,0.219396 0.272722,0 0.545445,0 0.818167,0 0,-0.07313 0,-0.146266 0,-0.219396 0.272722,0 0.545445,0 0.818167,0 0,0.07313 0,0.146264 0,0.219396 0.272723,0 0.545444,0 0.818168,0 m 0,-0.219396 c 0.272722,0 0.545444,0 0.818166,0 0,0.07313 0,0.146264 0,0.219396 0.272723,0 0.545445,0 0.818167,0 0,-0.07313 0,-0.146266 0,-0.219396 4.371349,0 8.742698,0 13.114047,0 1.721181,0.04482 3.273545,-1.412073 3.225915,-3.027655 m -26.157965,3.247051 c 0,-0.07313 0,-0.146266 0,-0.219396 m -0.818168,-3.027655 v 1.335161 1.91189 h 0.818167 m 9.140094,-3.510326 c -3.225916,0 -6.451831,0 -9.677746,0 -0.149482,-0.0041 -0.284876,0.12299 -0.280515,0.263275 m 11.056942,-1.294433 c 0.01724,0.549002 -0.513649,1.047398 -1.098681,1.031158 m 15.65702,-11.57463 c 1.645483,-0.495813 1.82686,-2.951968 0.249171,-3.64255 -0.315973,-0.163075 -0.676001,-0.251236 -1.03682,-0.250195 -1.897962,0 -3.795925,0 -5.693889,0 -0.609386,-0.0015 -1.217019,0.19467 -1.69656,0.547574 -3.984327,2.878712 -6.4123,7.54608 -6.380241,12.265117 0,0.541176 0,1.08235 0,1.623526 m -2.057105,4.541484 c 0,-0.07313 0,-0.146266 0,-0.219396 m 17.976459,-3.027654 c 0,-1.689345 0,-3.378689 0,-5.068034 m -1.63e-4,0 c 0.0521,-0.804179 -1.287963,-1.024185 -1.537634,-0.265103 -0.308761,0.762246 -0.617522,1.524493 -0.926282,2.28674 m 0,0 c -0.183076,0.467885 -0.517442,0.880933 -0.943371,1.177791 -1.581949,1.242573 -4.309125,0.07347 -4.388675,-1.842681 m 0,0 c 0.272557,-3.563491 2.878158,-6.854079 6.43511,-8.126619" />
+    </g>
+  </g>
+</svg>

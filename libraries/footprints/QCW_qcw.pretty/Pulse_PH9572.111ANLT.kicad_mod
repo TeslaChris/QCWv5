@@ -1,0 +1,270 @@
+(footprint "Pulse_PH9572.111ANLT"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMT Gate Drive Transformer, 1:1:1, 11.8x8.8x4.0mm (https://productfinder.pulseeng.com/products/datasheets/P663.pdf)")
+	(tags "pulse pa2005nl pa0173nl")
+	(property "Reference" "T5"
+		(at 6.459654 -3.920503 -90)
+		(layer "F.SilkS")
+		(uuid "afeb0179-416c-477d-8acc-5152b7698583")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PH9572.111ANLT"
+		(at 0 5.5 0)
+		(layer "F.Fab")
+		(uuid "17c94fa6-7a8b-43c1-b97b-f13e9e1f27d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Transformer_SMD:Pulse_PH9572.111ANLT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5a4bd14-687f-4d4c-abd1-e6189d15c88b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.ch/datasheet/2/447/datasheet_p883_1644367525-2903056.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e18b15b-c9bc-41e1-b304-0531afb15115")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "SMT Gate Drive Transformer, 1:1:1"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f977167-dd36-4779-a501-940f01199418")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.3 -0.775)
+		(end -4.3 -2.225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e9386f1-6ddd-44b7-9d9f-56544ec90f10")
+	)
+	(fp_line
+		(start -3.75 -5)
+		(end 3.75 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "764cf628-6934-4d81-86fd-bc09818a6619")
+	)
+	(fp_line
+		(start 3.75 5)
+		(end -3.75 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7848bc96-e68d-44bd-9441-cd04ae541e02")
+	)
+	(fp_line
+		(start 4.3 -2.225)
+		(end 4.3 -0.775)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "189ee8f4-9ad1-4327-905b-dfcb7670bf58")
+	)
+	(fp_poly
+		(pts
+			(xy 5.00238 -1.948615) (xy 5.24238 -1.618615) (xy 4.76238 -1.618615) (xy 5.00238 -1.948615)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "727625c2-4111-41a1-b9d6-83bd4202489e")
+	)
+	(fp_line
+		(start -5 -5.35)
+		(end 5 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c319ae09-c436-4b74-b953-f82042cec558")
+	)
+	(fp_line
+		(start -5 5.35)
+		(end -5 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "028afa77-abff-42f0-b9c4-14455f07ebfb")
+	)
+	(fp_line
+		(start 5 -5.35)
+		(end 5 5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "caf11f81-f2e6-4ced-b532-c2d1293289bb")
+	)
+	(fp_line
+		(start 5 5.35)
+		(end -5 5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3cee5ff1-158f-48a5-aefa-e285588cdceb")
+	)
+	(fp_line
+		(start -2 -4.32)
+		(end -2 4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8642e85b-1e60-471f-a86f-f85092a3b738")
+	)
+	(fp_line
+		(start 1 -4.32)
+		(end -2 -4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "369aa095-9102-4fab-a4a1-cef7abd98ca1")
+	)
+	(fp_line
+		(start 1 -4.32)
+		(end 2 -3.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b24d7b67-109d-4422-94c6-a15b29a44a57")
+	)
+	(fp_line
+		(start 2 4.32)
+		(end -2 4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b0ab4f47-0ac0-4ea3-9e94-7c6088d72406")
+	)
+	(fp_line
+		(start 2 4.32)
+		(end 2 -3.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0478c5a0-c6f6-4b3f-9d6c-d3712ac5b76f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "aff47f60-6b7a-46e8-8cb4-26c6602650ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 3.625 -3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "81faf1d0-4c5e-440c-b297-a6bed019157c")
+	)
+	(pad "3" smd rect
+		(at 3.625 1.25)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "59b1b691-b0f7-4d61-9ec4-95c49eb478a1")
+	)
+	(pad "4" smd rect
+		(at 3.625 3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b5cea70f-3056-47c7-8409-86c79631c68c")
+	)
+	(pad "5" smd rect
+		(at -3.625 3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b748a497-06d3-47af-8944-7a093f3c39b9")
+	)
+	(pad "6" smd rect
+		(at -3.625 1.25)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "805681ca-ed11-4588-a52d-dcc81db88e3c")
+	)
+	(pad "8" smd rect
+		(at -3.625 -3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8a4b03f8-bc36-49f1-918a-126a9aa98cd7")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Transformer_SMD.3dshapes/Pulse_PA2005NL.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

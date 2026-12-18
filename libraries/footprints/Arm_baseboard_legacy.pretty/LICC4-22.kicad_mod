@@ -1,0 +1,214 @@
+(footprint "LICC4-22"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.000003 -18.200002 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4692ee13-1746-45f7-aa43-837695e66643")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LICC4-22-TL"
+		(at 0.000001 -16.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a5c83b83-207f-4b13-8a88-f5465c2eb89d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Gaps:LICC4-22"
+		(at 0 -17.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e79481ad-2068-41c2-9f60-2c4a32c038a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.digikey.ch/de/products/detail/panduit-corp/LICC4-22TP-TL/21676577"
+		(at 0 -0.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "692c485a-bbfd-44c2-8de9-e0c46af2dfa6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mounting Hole with connection"
+		(at 0 -0.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f523fc2e-943a-4354-ad70-581bdb05eb00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(fp_line
+		(start -5.3 -24.3)
+		(end 5.299999 -24.300001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b2cea36-3bf1-401b-8146-8e94f0cc8771")
+	)
+	(fp_line
+		(start -5.3 6.3)
+		(end -5.3 -24.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5396d97-752f-4140-b5e0-1f12b275ee98")
+	)
+	(fp_line
+		(start 5.299999 -24.300001)
+		(end 5.300001 6.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e818beb-8b2b-44af-842f-f299a2a8b753")
+	)
+	(fp_line
+		(start 5.300001 6.3)
+		(end -5.3 6.3)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7a8b11c-ceed-4f24-81db-125fa208f5e9")
+	)
+	(fp_line
+		(start -4.999999 -23.999999)
+		(end -4.999999 6.000001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7767b934-fa78-4a18-b82f-73dbc98bf93d")
+	)
+	(fp_line
+		(start -4.999999 6.000001)
+		(end 4.999999 5.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d4f95f0f-38a3-49ac-825d-839b6e868bbe")
+	)
+	(fp_line
+		(start 4.999999 5.999999)
+		(end 5 -24)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4be8a530-c8f3-4812-b307-ddb8e6deb64b")
+	)
+	(fp_line
+		(start 5 -24)
+		(end -4.999999 -23.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "68ea13b5-60b3-4eb7-b648-eb28be81ebd3")
+	)
+	(fp_line
+		(start -4.999999 -23.999999)
+		(end 5 -24)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e957c902-287d-4517-b813-0b491cd84e18")
+	)
+	(fp_line
+		(start -4.999998 6.000003)
+		(end -4.999999 -23.999999)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8a51e4c3-8ac8-4f1e-8967-43b885335a57")
+	)
+	(fp_line
+		(start 5 -24)
+		(end 5 6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b856582-1156-4b96-add7-d71a145c20a8")
+	)
+	(fp_line
+		(start 5 6)
+		(end -4.999998 6.000003)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b7894639-d0fa-4a28-9f4b-2c8f9a32c709")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -15.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0efc49e6-80fc-43bc-ba74-9dc876becb58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0.000001 -18)
+		(size 10 30)
+		(drill 6
+			(offset 0 9)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.02525252525)
+		(solder_mask_margin 0.102)
+		(uuid "a1407d53-83fb-4f16-85ef-6159ee83dd94")
+	)
+)

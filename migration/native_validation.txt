@@ -1,0 +1,16 @@
+KiCad 10.0.8 — read-only CLI checks of KiCad 8 source files
+PASS native PCB statistics unchanged: Arm/Arm.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: Arm/Arm.kicad_sch
+PASS native PCB statistics unchanged: Arm/baffle/baffle.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: Arm/baffle/baffle.kicad_sch
+PASS native PCB statistics unchanged: Arm/disk/disk.kicad_pcb
+PASS native PCB statistics unchanged: Arm/disk/disk.kicad_pcb_with_middle.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: Arm/disk/disk.kicad_sch
+PASS native PCB statistics unchanged: Arm/disk/strut/strut.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: Arm/disk/strut/strut.kicad_sch
+PASS native PCB statistics unchanged: QCW.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: QCW.kicad_sch
+PASS native PCB statistics unchanged: drive_plate/NEMA34_mounting_plate.kicad_pcb
+PASS native PCB statistics unchanged: drive_plate/drive_plate.kicad_pcb
+PASS native schematic netlist components, library parts and nets unchanged: drive_plate/drive_plate.kicad_sch
+No DRC/ERC certification or 3D preview claimed.

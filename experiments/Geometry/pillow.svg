@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -1.5 3 3" width="400" height="400">
+  <g fill="none" stroke="black" stroke-width="0.02">
+
+    <!-- Top edge -->
+    <path d="
+      M 1 1
+      C 0.6 1.4, -0.6 1.4, -1 1
+    "/>
+
+    <!-- Left edge -->
+    <path d="
+      M -1 1
+      C -1.4 0.6, -1.4 -0.6, -1 -1
+    "/>
+
+    <!-- Bottom edge -->
+    <path d="
+      M -1 -1
+      C -0.6 -1.4, 0.6 -1.4, 1 -1
+    "/>
+
+    <!-- Right edge -->
+    <path d="
+      M 1 -1
+      C 1.4 -0.6, 1.4 0.6, 1 1
+    "/>
+
+  </g>
+</svg>

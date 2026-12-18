@@ -1,0 +1,29 @@
+### Footprint positions - created on 2025-08-16T15:17:23+0200 ###
+### Printed by KiCad version 8.0.7-8.0.7-0~ubuntu24.04.1
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                                  Package                                                          PosX       PosY       Rot  Side
+C1        UVZ1V102MHD                          C_Radial_D12.5mm_H20.0mm_P5.00mm                             133.2513   -94.9849  180.0000  bottom
+C21       C4ASMBW3680A3GJ                      C_Rect_L33.0mm_W20.0mm_P27.50mm_MKS4                         119.6013   -72.4849    0.0000  bottom
+C22       C4ASMBW3680A3GJ                      C_Rect_L33.0mm_W20.0mm_P27.50mm_MKS4                          85.1353   -72.4849    0.0000  bottom
+C24       R586N322050T0K                       C_Rect_L24.0mm_W12.8mm_P22.50mm_MKT                           68.5513  -117.8366  -90.0000  bottom
+C25       UVZ1V102MHD                          C_Radial_D12.5mm_H20.0mm_P5.00mm                             142.0513  -121.4849   90.0000  bottom
+C26       R586N322050T0K                       C_Rect_L24.0mm_W12.8mm_P22.50mm_MKT                           75.0513   -66.1366  -90.0000  bottom
+D6        GBU810-G                             Diode_Bridge_Vishay_GBU                                      165.5513   -82.0349   90.0000  bottom
+D12       SDS065J016G3-ISATH                   TO-247-3_Vertical                                            179.2013  -115.5349  -90.0000  bottom
+D13       SDS065J016G3-ISATH                   TO-247-3_Vertical                                            179.2013   -98.3349  -90.0000  bottom
+FL1       SCF19XV-100-1R1A009JV                L_CommonMode_PulseElectronics_PH9455x705NL_1                  52.1309   -81.2562    0.0000  bottom
+HS1       OMNI-UNI-40-75-D_7x_OMNI-UC_clips    Heatsink_AAVID_590302B03600G                                 171.7513  -132.2849    0.0000  bottom
+J1        IEC_60320_C14_Receptacle_703W-00/52  QUALTEK_703W-00_52                                            58.3353  -117.8229   90.0000  bottom
+J5        1984963                              TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal                  144.0013   -94.2849  180.0000  bottom
+L1        744710615                            L_Axial_L29.9mm_D14.0mm_P38.00mm_Horizontal_Vishay_IHA-105   192.5072   -95.9820  -90.0000  bottom
+L2        744710615                            L_Axial_L29.9mm_D14.0mm_P38.00mm_Horizontal_Vishay_IHA-105   192.7072   -58.4012  -90.0000  bottom
+Q3        IXXK110N65B4H1                       TO-264-3_Vertical                                            163.5513  -127.4849   90.0000  bottom
+Q4        IXXK110N65B4H1                       TO-264-3_Vertical                                            163.5544  -103.4846   90.0000  bottom
+R20       PF2472-4K7F1                         TO-247-2_Vertical                                            179.2013   -81.3349  -90.0000  bottom
+R21       LTO150F2R200JTE3                     TO-247-2_Vertical                                            179.2013   -64.1849  -90.0000  bottom
+R37       33R_1%_0603                          R_0603_1608Metric                                            133.3653  -118.4579  180.0000  bottom
+RV3       B72210S2321K101                      RV_Disc_D12mm_W5.4mm_P7.5mm                                   66.4908   -98.8303   90.0000  bottom
+RV4       B72210S2321K101                      RV_Disc_D12mm_W5.4mm_P7.5mm                                   71.1502  -101.5396  -90.0000  bottom
+TR1       Triad_VPP20-250                      Transformer_Triad_VPP16-310                                   79.8513  -123.9849    0.0000  bottom
+## End

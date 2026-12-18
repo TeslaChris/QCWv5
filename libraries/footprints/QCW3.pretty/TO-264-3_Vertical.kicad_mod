@@ -1,0 +1,356 @@
+(footprint "TO-264-3_Vertical"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "TO-264-3, Vertical, RM 5.45mm, see https://www.fairchildsemi.com/package-drawings/TO/TO264A03.pdf")
+	(tags "TO-264-3 Vertical RM 5.45mm")
+	(property "Reference" "REF**"
+		(at 5.7 4.5 360)
+		(layer "F.SilkS")
+		(uuid "f18ad7db-e241-49c3-acf3-e73cffcd1689")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IXXK110N65B4H1"
+		(at 5.45 4.35 360)
+		(layer "F.Fab")
+		(uuid "b56baf72-bc4a-4a4f-a617-f38c4d1c1383")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Package_TO_SOT_THT:TO-264-3_Vertical"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9df65c3-617f-46a7-b07e-0d87082ad050")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cf7431b9-9639-4864-9b56-3857c2af2922")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "N-IGBT transistor, gate/collector/emitter"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a81d841a-75a5-4b08-a0cb-7f25fe3394bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 15.57 -3.2)
+		(end 15.57 3.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a58cf621-7b2b-430b-883d-c08783d8ddff")
+	)
+	(fp_line
+		(start 12.3 0.22)
+		(end 15.57 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f7f3de4-e4a5-456a-ae38-8d732e41af9d")
+	)
+	(fp_line
+		(start 12.3 -3.2)
+		(end 15.57 -3.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7b94564-909a-447f-a53c-70685fef1709")
+	)
+	(fp_line
+		(start 7.1 -3.2)
+		(end 7.1 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6f31f21-2ad7-48c3-8362-f979eb6f7e8d")
+	)
+	(fp_line
+		(start 6.85 0.22)
+		(end 9.5 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5513f41c-8f5f-4219-94c6-b947cd07226b")
+	)
+	(fp_line
+		(start 6.85 -3.2)
+		(end 9.5 -3.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9352c1b-ecda-4d3b-9dbe-1fe8fe06b74f")
+	)
+	(fp_line
+		(start 3.8 -3.2)
+		(end 3.8 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7fe96efe-a850-4993-ba9f-ab3fe4fa5076")
+	)
+	(fp_line
+		(start 1.4 0.22)
+		(end 4.051 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33b61d3b-5d58-4bc4-85ec-085813fd7e04")
+	)
+	(fp_line
+		(start 1.4 -3.2)
+		(end 4.051 -3.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e267e209-086e-433a-b124-87c746e91896")
+	)
+	(fp_line
+		(start -4.67 3.22)
+		(end 15.57 3.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07d27715-174d-41f2-ac35-e5f00cbc0940")
+	)
+	(fp_line
+		(start -4.67 0.22)
+		(end -1.4 0.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7cee665-3331-49bb-a776-17d941cb565a")
+	)
+	(fp_line
+		(start -4.67 -3.2)
+		(end -1.4 -3.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b3e5e58-b9e3-4d7a-a6dd-bc761343120d")
+	)
+	(fp_line
+		(start -4.67 -3.2)
+		(end -4.67 3.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d25c9a7-a93e-4127-b678-28d916195593")
+	)
+	(fp_line
+		(start 15.7 3.35)
+		(end 15.7 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "729945a9-06da-4117-b2ed-5165161b224b")
+	)
+	(fp_line
+		(start 15.7 -2.5)
+		(end -4.8 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f2142b14-37da-4687-b781-0ca6915f709d")
+	)
+	(fp_line
+		(start -4.8 3.35)
+		(end 15.7 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "76f8766e-2a86-44e9-8e2f-394067df33b2")
+	)
+	(fp_line
+		(start -4.8 -2.5)
+		(end -4.8 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b169556e-0e35-45b7-8fc3-b53afad1ac35")
+	)
+	(fp_line
+		(start 15.45 3.1)
+		(end 15.45 -1.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b6de300-d099-4ff8-b60d-396226cd8e52")
+	)
+	(fp_line
+		(start 15.45 -1.9)
+		(end -4.55 -1.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d9a1c80b-d80d-4d51-8065-d7a9cdd6eec5")
+	)
+	(fp_line
+		(start 7.1 -1.9)
+		(end 7.1 0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf9b500a-7cb2-435e-bcbe-3e4710275112")
+	)
+	(fp_line
+		(start 3.8 -1.9)
+		(end 3.8 0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57d409f9-a0b1-4996-ae11-86adf73a1e35")
+	)
+	(fp_line
+		(start -4.55 3.1)
+		(end 15.45 3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ea63b488-1d95-4876-909c-2dca69800147")
+	)
+	(fp_line
+		(start -4.55 0.1)
+		(end 15.45 0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f69659f4-bd3b-43f6-adbd-5df947fb0c68")
+	)
+	(fp_line
+		(start -4.55 -1.9)
+		(end -4.55 3.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf7556df-2aeb-45a2-98a4-7bea486c95b9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.45 -3.02 360)
+		(layer "F.Fab")
+		(uuid "be56504d-eac0-4e3f-9821-93cc0c8d173e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.5 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a83f1f61-3251-45dc-bbea-a9f90f81b0de")
+	)
+	(pad "2" thru_hole oval
+		(at 5.45 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.5 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "01683c36-a770-42c4-bd3c-5b95d3d60285")
+	)
+	(pad "3" thru_hole oval
+		(at 10.9 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.5 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4c270575-72b2-4520-9e8e-d09d35b8782b")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-264-3_Vertical.wrl"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

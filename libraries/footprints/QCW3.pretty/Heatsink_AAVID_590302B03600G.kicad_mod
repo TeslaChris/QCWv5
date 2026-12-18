@@ -1,0 +1,200 @@
+(footprint "Heatsink_AAVID_590302B03600G"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(locked yes)
+	(layer "F.Cu")
+	(descr "Heatsink, 25.4x25.4x42.54mm, TO-220, https://www.boydcorp.com/aavid-datasheets/Board-Level-Cooling-Channel-5903.pdf")
+	(tags "heatsink")
+	(property "Reference" "REF**"
+		(at 8.5 1.7 360)
+		(layer "F.SilkS")
+		(uuid "2ed3f957-1834-4b0e-815e-6ddb4ba17303")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OMNI-UNI-40-75-D 3x OMNI-UC clips"
+		(at 2.54 27.04 360)
+		(layer "F.Fab")
+		(uuid "9090e3f2-9861-4157-93d5-dab8aa1d4984")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Library:Heatsink_AAVID_590302B03600G"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f516283c-3fae-48f0-8f04-7c98af34df4a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a3c806f-50fe-45b5-a0fb-3802be9e5bd8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Heatsink with electrical connection, 2 pin"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9224f325-326e-46da-bfd3-72528b3f0029")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole allow_missing_courtyard)
+	(fp_line
+		(start 21 74)
+		(end -21 74)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "59530f39-8088-4c93-8beb-45213858dbd2")
+	)
+	(fp_line
+		(start 5 0)
+		(end 5 70.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "16eafe62-dec7-4436-a1f8-b17afe8c4957")
+	)
+	(fp_line
+		(start 2 0)
+		(end 2 -2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cb169931-5a49-4e89-9d10-d893eafafa4b")
+	)
+	(fp_line
+		(start -5 0)
+		(end -5 70.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cb116340-899e-42ec-9f16-871317c890c3")
+	)
+	(fp_line
+		(start -21 -3)
+		(end 21 -3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b64b0bb0-f0a7-4cda-a018-fbb3da0eb099")
+	)
+	(fp_line
+		(start 20 73)
+		(end -20 73)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "53924e8c-c353-4e13-a874-cfeb27e3120f")
+	)
+	(fp_line
+		(start 20 -2.03)
+		(end 20 72.97)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fdaa2702-7f53-4db2-ad88-d0b844202d71")
+	)
+	(fp_line
+		(start 20 -2.03)
+		(end -20 -2.03)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c0382bd0-9ca7-4701-92f9-01b195f7b42d")
+	)
+	(fp_line
+		(start -20 -2)
+		(end -20 73)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b59ea92-4faf-4736-9df4-457fe00584e1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 12.04 360)
+		(layer "F.Fab")
+		(uuid "be94da10-b52b-48cd-b27b-cea51c74e78e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0 90)
+		(size 5.05 3)
+		(drill oval 3.55 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "05a84a8c-06aa-491f-b435-f035a7a7fc00")
+	)
+	(pad "2" thru_hole oval
+		(at 0 70.94 270)
+		(size 5.05 3)
+		(drill oval 3.55 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7686802c-4b75-4978-865a-e5cdcac4edfa")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/omni-uni-40-75-d.stp"
+		(opacity 0.8000)
+		(offset
+			(xyz -5 -35.5 2.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

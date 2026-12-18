@@ -1,0 +1,276 @@
+(footprint "BAT_BK-82"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.624999 -3.000002 0)
+		(layer "F.SilkS")
+		(uuid "d91ddc84-ad69-489a-bc0a-4ced4597d8ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BK-82"
+		(at 1.914999 11.209996 0)
+		(layer "F.Fab")
+		(uuid "36318493-c6ad-488b-b3cf-490fc5976e4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Library:BAT_BK-82"
+		(at 0.000001 3.555 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8cc8940c-1787-4eb0-b820-225a9350e964")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.000001 3.555 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "778d83fb-e8fa-4661-9775-ec1645cc0e07")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.000001 3.555 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66561cbf-8f18-4f59-b8a6-a7c806462d42")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "E"
+		(at 0.000001 3.555 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "160f8cb6-e7e2-4dc5-bf5c-5271189ad271")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "MPD"
+		(at 0.000001 3.555 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0500458c-5301-47a4-abde-a7d5763a1d83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "12.70 mm"
+		(at 0.000001 3.555 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bac92ef0-b24d-4b70-bd99-0f1c5916441b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0.000001 3.555 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8d5fee0b-e794-4fea-b737-43c87c3d298e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 3.810003 7.619999)
+		(end 1.67 7.62)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "42060509-a5bb-4697-a4b7-fac140919078")
+	)
+	(fp_line
+		(start 3.81 -1.830001)
+		(end 3.810003 7.619999)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf4d3229-fd1a-4c3b-b558-da51bd32204a")
+	)
+	(fp_line
+		(start -1.67 7.62)
+		(end -3.81 7.620003)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4aba1e13-759b-4f58-95e0-b6190a313ad3")
+	)
+	(fp_line
+		(start -3.81 7.620003)
+		(end -3.81 -1.830001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d266020-b534-4999-85e4-9fa0aa2bcdb1")
+	)
+	(fp_line
+		(start -3.81 -1.830001)
+		(end 3.81 -1.830001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c21459ce-d856-4dc7-98c9-b8271432267e")
+	)
+	(fp_line
+		(start 4.060002 9.190001)
+		(end 4.060002 -2.08)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a16a83be-e1df-4f19-8d6f-a5d249f8f2af")
+	)
+	(fp_line
+		(start 4.060002 -2.08)
+		(end -4.06 -2.080001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8cac2baa-f381-4790-a443-e00bed5327e8")
+	)
+	(fp_line
+		(start -4.06 -2.080001)
+		(end -4.060003 9.19)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2f35fa9c-67d8-4c9d-9723-94bdec6caff4")
+	)
+	(fp_line
+		(start -4.060003 9.19)
+		(end 4.060002 9.190001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a92eb5bc-3b80-4d8d-8041-e7ae05f9e557")
+	)
+	(fp_line
+		(start 3.810003 7.619999)
+		(end -3.81 7.620003)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "35349c3c-b7ff-403d-98a1-7e0db588ff9e")
+	)
+	(fp_line
+		(start 3.81 -1.830001)
+		(end 3.810003 7.619999)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b24afdf-a27e-4a3a-964b-737fca0c21b6")
+	)
+	(fp_line
+		(start -3.81 7.620003)
+		(end -3.81 -1.830001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ea023c6-ddf5-4877-bded-72183ddc44e4")
+	)
+	(fp_line
+		(start -3.81 -1.830001)
+		(end 3.81 -1.830001)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ef5260f3-233f-4907-b828-cc6e7bf60776")
+	)
+	(pad "S1" thru_hole circle
+		(at 0 0 180)
+		(size 2.67 2.67)
+		(drill 1.78)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "cf6bb28b-865d-4070-8608-6fb5307e79e3")
+	)
+	(pad "S2" thru_hole circle
+		(at 0 7.62 180)
+		(size 2.67 2.67)
+		(drill 1.78)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "fbf9a4b4-62aa-4dcc-b381-58a2998c3956")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/Arm/BK-82.step"
+		(offset
+			(xyz 0 -2.89 -4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

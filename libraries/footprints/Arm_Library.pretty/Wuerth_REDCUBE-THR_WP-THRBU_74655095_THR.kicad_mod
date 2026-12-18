@@ -1,0 +1,323 @@
+(footprint "Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "REDCUBE THR with internal through-hole thread WP-THRBU (https://www.we-online.de/katalog/datasheet/74655095.pdf)")
+	(tags "screw terminal thread redcube thr power connector")
+	(property "Reference" "REF**"
+		(at 0 -7.5 0)
+		(layer "F.SilkS")
+		(uuid "ca254aa3-88a6-4eef-bf7d-124fa3df36d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Screw_Terminal_01x01"
+		(at 0 7.5 0)
+		(layer "F.Fab")
+		(uuid "4f9e9b10-0653-4901-9d60-fbb4ccc4eff7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "903796b2-93e8-4856-8ed6-1b31bf6a3ad5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "650ca32f-a01a-426f-b039-830ddf551e3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43bdf17a-84a0-4557-8c4a-d5599f663843")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(fp_line
+		(start -5.2 -2.7)
+		(end -5.2 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16eada99-0ae9-4277-a404-e28e90c3a7aa")
+	)
+	(fp_line
+		(start -5.2 1.7)
+		(end -5.2 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e483705-71ee-4d8d-a59c-85a8692d83c3")
+	)
+	(fp_line
+		(start -2.7 -5.2)
+		(end -1.7 -5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4646f6f0-8a4d-4c80-b013-90fed9c8c8d6")
+	)
+	(fp_line
+		(start -2.7 5.2)
+		(end -1.7 5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78f84da4-91a2-4000-b258-7c49bd3ba020")
+	)
+	(fp_line
+		(start 1.7 -5.2)
+		(end 2.7 -5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01012fc4-61fa-4639-ba98-d2abdb88d1e1")
+	)
+	(fp_line
+		(start 1.7 5.2)
+		(end 2.7 5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a0901e09-ba03-4813-ab11-0c1d50b2150b")
+	)
+	(fp_line
+		(start 5.2 -1.7)
+		(end 5.2 -2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ecb10f52-984e-4f7b-aa41-5e8e22bb06b4")
+	)
+	(fp_line
+		(start 5.2 2.7)
+		(end 5.2 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5a912f1a-3b09-4c08-8d54-103f6a3e30d3")
+	)
+	(fp_line
+		(start -6.54 -6.54)
+		(end 6.54 -6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "74a2f4da-a87f-4f8a-bdee-1e2c10e1eb83")
+	)
+	(fp_line
+		(start -6.54 6.54)
+		(end -6.54 -6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "82d21864-a2a1-451c-9945-f5131a629127")
+	)
+	(fp_line
+		(start 6.54 -6.54)
+		(end 6.54 6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "efc3dafe-ccaa-4aff-a3c5-a2afc32ee0aa")
+	)
+	(fp_line
+		(start 6.54 6.54)
+		(end -6.54 6.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "25c90bdf-1962-4a6e-b33c-26f193d1256d")
+	)
+	(fp_line
+		(start -5 -5)
+		(end 5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5db7828d-8746-421b-9419-52b8ed377445")
+	)
+	(fp_line
+		(start -5 5)
+		(end -5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "781ad9fb-6437-4e23-b5f7-2db2d8fb5eb6")
+	)
+	(fp_line
+		(start 5 -5)
+		(end 5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d473bb93-8fee-4ce5-a06e-0751b6afef92")
+	)
+	(fp_line
+		(start 5 5)
+		(end -5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f09a433c-af8d-48e8-9fea-d0613e2e3bf3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "03ac346b-40a9-4c1c-8c05-7284c44fedad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5.3 5.3)
+		(drill 5.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e35a9554-ed75-4d69-811f-72830ed091ea")
+	)
+	(pad "1" thru_hole circle
+		(at -4.435001 -4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "be7d3d32-030c-4fe7-ae94-6ab838c1c8c3")
+	)
+	(pad "1" thru_hole circle
+		(at -4.435001 0)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "94cb0ef5-71a4-476e-a716-5a5143fdd7bc")
+	)
+	(pad "1" thru_hole circle
+		(at -4.435001 4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "27f9b989-ad3b-4693-a48f-38c7b920a52f")
+	)
+	(pad "1" thru_hole circle
+		(at 0 -4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7a4d1d88-08d2-4b4f-ae18-e71b61cc2b49")
+	)
+	(pad "1" thru_hole circle
+		(at 0 4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63584c61-0693-45ba-a60e-7fe9362d1153")
+	)
+	(pad "1" thru_hole circle
+		(at 4.435001 -4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f4cb79cd-5354-4574-a893-ba4a732f7f7b")
+	)
+	(pad "1" thru_hole circle
+		(at 4.435001 0)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "abe3699c-d889-4ac9-87d8-9463155f1fe7")
+	)
+	(pad "1" thru_hole circle
+		(at 4.435001 4.435001)
+		(size 3.2 3.2)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d6f35577-013e-4fff-bfa6-f23147d09c25")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/TerminalBlock_Wuerth.3dshapes/Wuerth_REDCUBE-THR_WP-THRBU_74655095_THR.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

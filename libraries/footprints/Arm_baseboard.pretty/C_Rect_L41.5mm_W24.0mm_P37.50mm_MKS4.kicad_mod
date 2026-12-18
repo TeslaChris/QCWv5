@@ -1,0 +1,264 @@
+(footprint "C_Rect_L41.5mm_W24.0mm_P37.50mm_MKS4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=37.50mm, , length*width=41.5*24mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 37.50mm  length 41.5mm width 24mm Capacitor")
+	(property "Reference" "REF**"
+		(at 18.75 -13.250001 180)
+		(layer "F.SilkS")
+		(uuid "337a6d2f-b339-441c-bb61-5fec99bdc39a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C4ASWBW3680A3HJ"
+		(at 18.75 13.250001 180)
+		(layer "F.Fab")
+		(uuid "2f8f2988-c9ed-4ad8-aa9a-d1b9312831ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Library:C_Rect_L41.5mm_W24.0mm_P37.50mm_MKS4"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76a1afb3-6693-407f-8216-f5266f8c19a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6999370d-493c-45c2-b376-e5f1a45dd8e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Unpolarized capacitor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe399d42-19d7-4f52-afc3-494704df489a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_bom)
+	(fp_line
+		(start -2.12 -12.12)
+		(end -2.12 12.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64e6137a-2694-4f45-aa50-26aee2cf1891")
+	)
+	(fp_line
+		(start -2.12 -12.12)
+		(end 39.62 -12.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "790a081e-9272-47cf-b3c3-95b6a78e7e76")
+	)
+	(fp_line
+		(start -2.12 12.12)
+		(end 39.62 12.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "990d6def-c985-4ded-bd87-2c37a1541107")
+	)
+	(fp_line
+		(start 39.62 -12.12)
+		(end 39.62 12.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2d6c2be-cec7-492e-ab54-2de393f2cbc1")
+	)
+	(fp_line
+		(start -2.25 -12.25)
+		(end -2.25 12.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "56d3bab2-92d1-4c2f-91f0-66351583d741")
+	)
+	(fp_line
+		(start -2.25 12.25)
+		(end 39.75 12.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ab0076d3-915f-44f9-b32d-05e6d6cd06ae")
+	)
+	(fp_line
+		(start 39.75 -12.25)
+		(end -2.25 -12.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd86870c-0299-4d8f-af18-f4563b1a853f")
+	)
+	(fp_line
+		(start 39.75 12.25)
+		(end 39.75 -12.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "725fab76-dbc1-4566-bcb8-4485dd9a4044")
+	)
+	(fp_line
+		(start -2 -12)
+		(end -2 12)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4286b911-e409-470b-9798-92352d48f0e8")
+	)
+	(fp_line
+		(start -2 12)
+		(end 39.5 12)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af589403-5bbe-4ece-a889-b4ed31e1df38")
+	)
+	(fp_line
+		(start 39.5 -12)
+		(end -2 -12)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf0c8205-9c13-496c-9106-74aa3bab3889")
+	)
+	(fp_line
+		(start 39.5 12)
+		(end 39.5 -12)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8b51997c-70e9-42db-a4cf-3c6a9919e737")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 18.75 0 180)
+		(layer "F.Fab")
+		(uuid "2e1db8e3-f625-4eb4-9286-a43c327b9566")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 5.1)
+		(size 3.2 3.2)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "dde01e1e-d44d-4f01-951a-a51bd524fc41")
+	)
+	(pad "2" thru_hole circle
+		(at 37.5 5.100001)
+		(size 3.2 3.2)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "84e739b8-3fc5-4296-b7ea-93d5f79ea03d")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -5.1)
+		(size 3.2 3.2)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "ff862c33-24d5-4130-a665-2f24bc3bc6a0")
+	)
+	(pad "4" thru_hole circle
+		(at 37.500001 -5.1)
+		(size 3.2 3.2)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "c62b63af-7fba-4f81-a3ac-70d6f625fbd7")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/Arm/C4ASWBW3680A3HJ.step"
+		(offset
+			(xyz -1.5 11.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

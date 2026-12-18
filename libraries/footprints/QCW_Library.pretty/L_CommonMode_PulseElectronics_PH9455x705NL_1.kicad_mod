@@ -1,0 +1,238 @@
+(footprint "L_CommonMode_PulseElectronics_PH9455x705NL_1"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "common mode, inductor, filter, https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl")
+	(tags "cmode choke dual")
+	(property "Reference" "REF**"
+		(at -6.15 -5.7 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "32d26c10-3e84-4846-a91a-469bfa154023")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PH9455x705NL"
+		(at 7.3 5 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6b031f95-616d-485e-8536-5aabd63950d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Inductor_THT:L_CommonMode_PulseElectronics_PH9455x705NL_1"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0acc1ab6-c22b-41cf-a216-a918c8400139")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://productfinder.pulseelectronics.com/api/open/product-attachments/datasheet/ph9455.105nl"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bd814968-5c13-492b-8b43-6d9776b3b583")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Common mode choke, 9A, 380VAC, 6.5mH, 14 mOhm, PH9455x705NL"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4c00d12-1b99-4ae1-8afb-f4b628eee378")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 15.9 18.6)
+		(end 15.9 -8.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2ad28d0e-7c17-4064-954e-92bc42c2cd3d")
+	)
+	(fp_line
+		(start 15.9 -8.6)
+		(end -2.25 -8.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b453bc16-12a6-4383-9811-1db1f9f7527d")
+	)
+	(fp_line
+		(start -2.25 -8.6)
+		(end -3.3 -7.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7d11ff7-75e8-4f27-9c84-e99542b9326e")
+	)
+	(fp_line
+		(start -3.3 18.6)
+		(end 15.9 18.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1e8c922-f56e-4acb-99a5-3eae266d2e13")
+	)
+	(fp_line
+		(start -3.3 -7.55)
+		(end -3.3 18.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "355bc73b-af30-4689-b8f6-df82d1345b9b")
+	)
+	(fp_rect
+		(start -3.45 -8.75)
+		(end 16.05 18.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "7f4b69c7-573d-428f-8d13-136b32ce2f1f")
+	)
+	(fp_line
+		(start 15.8 18.5)
+		(end -3.2 18.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97049f09-2aba-4307-b798-0bc09911b1d7")
+	)
+	(fp_line
+		(start 15.8 -8.5)
+		(end 15.8 18.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31643945-3367-4c5b-9478-638774c7c6be")
+	)
+	(fp_line
+		(start -2.2 -8.5)
+		(end 15.8 -8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "41fd2500-3705-4916-849b-516f65b93126")
+	)
+	(fp_line
+		(start -3.2 18.5)
+		(end -3.2 -7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "78706af0-343a-4e33-a011-c6ad8ac79d1f")
+	)
+	(fp_line
+		(start -3.2 -7.5)
+		(end -2.2 -8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "50ed2fc4-9560-4dcf-abe3-7d211503869f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.3 6.5 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0b3c64ed-9c7a-40bf-bb54-958479ea7187")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 180)
+		(size 3 3)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "583666f8-db20-4394-b43a-ba4ad006f599")
+	)
+	(pad "2" thru_hole circle
+		(at 0 10 180)
+		(size 3 3)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "47c4130c-dab5-415c-9c45-10ab125a0d3b")
+	)
+	(pad "3" thru_hole circle
+		(at 12.6 10 180)
+		(size 3 3)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "92411c83-f56a-4f44-a4bc-81f11660fbc6")
+	)
+	(pad "4" thru_hole circle
+		(at 12.6 0 180)
+		(size 3 3)
+		(drill 1.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d97cef56-2125-4018-aa90-8db1d763e6a7")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/PH9455.STEP"
+		(offset
+			(xyz 6.5 -5 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

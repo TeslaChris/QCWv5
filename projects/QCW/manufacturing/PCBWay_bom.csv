@@ -1,0 +1,40 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description
+"C1, C25",2,UVZ1V102MHD,C_Radial_D12.5mm_H20.0mm_P5.00mm,,,,tht,Polarized capacitor
+C10,1,1n 50V C0G 0603,C_0603_1608Metric,,,,smt,"Unpolarized capacitor, small symbol"
+"C11, C12, C13, C2, C3, C4, C7",7,0.1u 16V X7R 0603,C_0603_1608Metric,,,,smt,"Unpolarized capacitor, small symbol"
+"C14, C5, C9",3,10u 16V X7S 0603,C_0603_1608Metric,,,,smt,"Unpolarized capacitor, small symbol"
+"C15, C16, C17, C18, C6",5,0.33u 16V X7R 0603,C_0603_1608Metric,,,,smt,"Unpolarized capacitor, small symbol"
+"C19, C20, C23",3,GA342DR7GF102KW02L,C_1808_4520Metric,,,,smt,"Unpolarized capacitor, small symbol"
+"C21, C22",2,C4ASMBW3680A3GJ,C_Rect_L33.0mm_W20.0mm_P27.50mm_MKS4,,,,tht,"Unpolarized capacitor, small symbol"
+C24,1,1n 50V C0G 0603,C_0603_1608Metric,,,Yes,smt,"Unpolarized capacitor, small symbol"
+C8,1,0.01u 16V X7R 0603,C_0603_1608Metric,,,,smt,"Unpolarized capacitor, small symbol"
+D1,1,ABS6,Diode_Bridge_Diotec_ABS,,,,smt,"Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+"D10, D9",2,LED,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,,,,smt,Light emitting diode
+"D2, D5, D7, D8",4,5KP188A,D_P600_R-6_P20.00mm_Horizontal,,,,tht,"5000W unidirectional Transient Voltage Suppressor, P-600"
+"D3, D4",2,BAV99,SOT-23,,,,smt,"BAV99 High-speed switching diodes, SOT-23"
+D6,1,KBU8M,Diode_Bridge_Vishay_KBU,,,,tht,"Single-Phase Bridge Rectifier, 700V Vrms, 8.0A If, KBU package"
+"FB1, FB2",2,MPZ1608S601ATA00,L_0603_1608Metric,,,,smt,"Ferrite bead, small symbol"
+FL1,1,Choke_CommonMode_PulseElectronics_PH9455x705NL,L_CommonMode_PulseElectronics_PH9455x705NL_1,,,,tht,"Common mode choke, 9A, 380VAC, 6.5mH, 14 mOhm, PH9455x705NL"
+HS1,1,OMNI-UNI-40-75-D 3x OMNI-UC clips,Heatsink_AAVID_590302B03600G,,,,tht,"Heatsink with electrical connection, 2 pin"
+J1,1,IEC_60320_C14_Receptacle 703W-00/52,QUALTEK_703W-00_52,,,,tht,"C14 Plug, 10A max"
+"J2, J3",2,WP-THRBU THR Bush 74650074R,Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR,,,,tht,"Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+"J4, J5",2,1984963,TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal,,,,tht,"Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+"Q1, Q2",2,BC817W,SOT-323_SC-70,,,,smt,"0.8A Ic, 45V Vce, NPN Transistor, SOT-323"
+"Q3, Q4",2,IXXK110N65B4H1,TO-264-3_Vertical,,,,tht,"N-IGBT transistor, gate/collector/emitter"
+"R1, R14, R16, R17",4,51K 1% 0603,R_0603_1608Metric,,,,smt,Resistor
+"R10, R12, R18, R19, R2, R22, R3, R4, R5, R8",10,10K 1% 0603,R_0603_1608Metric,,,,smt,Resistor
+"R11, R13, R15, R30, R31, R6, R9",7,1K 1% 0603,R_0603_1608Metric,,,,smt,Resistor
+"R23, R24, R25, R26, R27, R28",6,1M0 1% 1206,R_1206_3216Metric,,,,smt,Resistor
+R29,1,1R 1% 0603,R_0603_1608Metric,,,,smt,Resistor
+R7,1,2K 1% 0603,R_0603_1608Metric,,,,smt,Resistor
+RV1,1,PT01-D1200-B104,Potentiometer_Alps_RK09K_Single_Vertical,,,,tht,Potentiometer with a mounting pin
+RV2,1,PT01-D1200-B203,Potentiometer_Alps_RK09K_Single_Vertical,,,,tht,Potentiometer with a mounting pin
+"T1, T2",2,PH9572.111ANLT,Pulse_PH9572.111ANLT,,,,smt,"SMT Gate Drive Transformer, 1:1:1"
+TR1,1,Triad_VPP24-210,Transformer_Triad_VPP16-310,,,,tht,"Power transformer, 2x Pri, 2x Sec, 230/115 VAC to 16/8V (0.31/0.62 A)"
+U1,1,BDJ5FC0FP,TO-252-2,,,,smt,"1A, 15.0V LDO regulator with OVP & TSP, without enable, TO-252"
+U2,1,BD50FC0FP,TO-252-2,,,,smt,"1A, 5.0V LDO regulator with OVP & TSP, without enable, TO-252"
+U3,1,NA556,SOIC-14_3.9x8.7mm_P1.27mm,,,,smt,"Dual Precision Timers, DIP-14/SOIC-14/SSOP-14"
+"U4, U8",2,UCC27511ADBV,SOT-23-6,,,,smt,"Single-Channel High-Speed Low-Side Gate Driver With 4-A Peak Source and 8-A Peak Sink, SOT-23-6"
+"U5, U9",2,ZXGD3004E6,SOT-23-6,,,,smt,"8A (peak) Gate driver, 40V, 1ns delay, SOT-23-6"
+U6,1,SN74HC14DR,SOIC-14_3.9x8.7mm_P1.27mm,,,,smt,Hex inverter schmitt trigger
+U7,1,SN74HC74DR,SOIC-14_3.9x8.7mm_P1.27mm,,,,smt,"Dual D Flip-flop, Set & Reset"

@@ -1,0 +1,322 @@
+(footprint "Transformer_Coilcraft_CST1"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Current sense transformer, SMD, 8.0x8.13x5.3mm (https://www.coilcraft.com/pdfs/cst.pdf)")
+	(tags "Transformer current sense SMD")
+	(property "Reference" "T3"
+		(at 0 -5 0)
+		(layer "F.SilkS")
+		(uuid "91b5f2d3-7a33-4dfc-9cfc-4da6fe0739be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CST1"
+		(at 0 5 0)
+		(layer "F.Fab")
+		(uuid "477329a7-0cea-48bb-86a3-9d447913a909")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Transformer_SMD:Transformer_Coilcraft_CST1"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a99ef2ca-8d05-4bf6-9c32-6cc9229a64f2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.coilcraft.com/pdfs/cst.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38c47262-d31f-45d0-97a5-d5e89f5150ac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Coilcraft Current Sense Transformer, SMD, 20A, 1:20 to 1:125"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61d60268-971d-44a8-8143-fdb49e8dd918")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.22 -3.095)
+		(end -3.22 -2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17b5e39f-1425-4918-98b5-8024f057302e")
+	)
+	(fp_line
+		(start -3.22 -3.095)
+		(end -1.75 -3.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dcaec9c8-1cca-4af8-a26d-40b030c50af6")
+	)
+	(fp_line
+		(start -3.22 3.095)
+		(end -3.22 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0309bd9-3f2f-474f-9212-59326ca43c68")
+	)
+	(fp_line
+		(start -3.22 3.095)
+		(end -1.75 3.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4de03113-2273-4764-bfa8-cccf003c8f12")
+	)
+	(fp_line
+		(start 3.22 -3.095)
+		(end 1.75 -3.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b01a0557-ed0a-4338-914c-727368a72c08")
+	)
+	(fp_line
+		(start 3.22 -3.095)
+		(end 3.22 -2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ed41250-fc63-456b-b578-da8d514c9337")
+	)
+	(fp_line
+		(start 3.22 3.095)
+		(end 1.75 3.095)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "77fe2909-f16e-4012-a3ff-5677ca2fde8a")
+	)
+	(fp_line
+		(start 3.22 3.095)
+		(end 3.22 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38a26efd-1295-4ef2-bda7-cf7bb208eb94")
+	)
+	(fp_poly
+		(pts
+			(xy -3.7 -2.7) (xy -3.94 -3.03) (xy -3.46 -3.03) (xy -3.7 -2.7)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "fd09b825-611f-4c6a-90ff-08a7ffa1e510")
+	)
+	(fp_line
+		(start -4.65 -4.1)
+		(end -4.65 4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b48275d-2eff-470a-b9b3-95f4b426ddc6")
+	)
+	(fp_line
+		(start -4.65 4.1)
+		(end 4.65 4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "44d18a52-2a4d-40f3-9091-e3d9a807621e")
+	)
+	(fp_line
+		(start 4.65 -4.1)
+		(end -4.65 -4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "25c9b628-ec7e-4bb5-9952-1ec89398c6c3")
+	)
+	(fp_line
+		(start 4.65 4.1)
+		(end 4.65 -4.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2f1cfee5-9aeb-4367-bf7e-0ff61c5da805")
+	)
+	(fp_line
+		(start -3.11 2.985)
+		(end -3.11 -1.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6eafa088-9a72-4b23-abaa-f09881ce7137")
+	)
+	(fp_line
+		(start -3.11 2.985)
+		(end 3.11 2.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "778fe23b-d3a4-4a95-ae16-0b0d8977db35")
+	)
+	(fp_line
+		(start -2.11 -2.985)
+		(end -3.11 -1.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a85c0237-46d3-4080-8959-dd8dd927e34b")
+	)
+	(fp_line
+		(start -2.11 -2.985)
+		(end 3.11 -2.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e48a6a2d-ebb6-43db-9277-8bd623d6a5b9")
+	)
+	(fp_line
+		(start 3.11 2.985)
+		(end 3.11 -2.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2dbe29fb-33e4-461f-92d2-477d78c1d84a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "63413c1c-7495-42bd-bd63-f9cd7ec7e886")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.6 -1.85)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1ff67543-3847-4ceb-b395-b39b725c0a41")
+	)
+	(pad "2" smd rect
+		(at -3.6 0)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "3923aec5-318b-4902-96a7-6401ec966da4")
+	)
+	(pad "3" smd rect
+		(at -3.6 1.85)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8c15ca87-4dd4-4dc4-ac83-3cb70536dafc")
+	)
+	(pad "4" smd rect
+		(at 3.6 1.85)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "57d07304-8951-494d-a57c-d472f8c5868f")
+	)
+	(pad "5" smd rect
+		(at 3.6 0)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "70303ea5-17d8-4c55-9b89-8c719f0d29c6")
+	)
+	(pad "6" smd rect
+		(at 3.6 -1.85)
+		(size 1.6 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "eb232f3a-7397-4fed-a1fd-fc4d679c138a")
+	)
+	(pad "7" smd rect
+		(at 0 -2.6)
+		(size 3 2.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0b8c5c85-c7b9-4920-95be-0986bda3b4c8")
+	)
+	(pad "8" smd rect
+		(at 0 2.6)
+		(size 3 2.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "97d1070f-9980-4da7-a307-ac2bc03daa12")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/Coilcraft-CST1.step"
+		(offset
+			(xyz 0 0 0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

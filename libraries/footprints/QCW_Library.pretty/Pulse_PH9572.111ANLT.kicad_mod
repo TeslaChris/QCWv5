@@ -1,0 +1,270 @@
+(footprint "Pulse_PH9572.111ANLT"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMT Gate Drive Transformer, 1:1:1, 11.8x8.8x4.0mm (https://productfinder.pulseeng.com/products/datasheets/P663.pdf)")
+	(tags "pulse pa2005nl pa0173nl")
+	(property "Reference" "REF**"
+		(at 6 -3.920503 -90)
+		(layer "F.SilkS")
+		(uuid "0237b7ee-670c-46e2-b652-a213c4b28be3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PH9572.111ANLT"
+		(at 0 5.5 0)
+		(layer "F.Fab")
+		(uuid "b8eff7ec-40f7-43c7-9c49-a36cf37a174e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "qcw:Pulse_PH9572.111ANLT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb17c750-b472-4a66-a4c0-ff054ce9ae4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.ch/datasheet/2/447/datasheet_p883_1644367525-2903056.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87f8a818-256a-49a5-9e83-cae49d0f5469")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "SMT Gate Drive Transformer, 1:1:1"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e30e2593-e6f8-4b12-a8a9-5a21c84a3326")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.3 -0.775)
+		(end -4.3 -2.225)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60b71754-32fe-45ce-8e01-3a5ccd55b35f")
+	)
+	(fp_line
+		(start -3.75 -5)
+		(end 3.75 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "62c5356f-9185-4831-ba7a-de5b7072220d")
+	)
+	(fp_line
+		(start 3.75 5)
+		(end -3.75 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73ba8e7e-e993-4afd-a342-7ab608bdecba")
+	)
+	(fp_line
+		(start 4.3 -2.225)
+		(end 4.3 -0.775)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c2952b55-be2a-40d9-8ff4-5b5e3be7d4dd")
+	)
+	(fp_poly
+		(pts
+			(xy 5.00238 -1.948615) (xy 5.24238 -1.618615) (xy 4.76238 -1.618615) (xy 5.00238 -1.948615)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "ca745e7a-e5e6-4de2-9620-0b33e0980900")
+	)
+	(fp_line
+		(start -5 -5.35)
+		(end 5 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4b921c09-18b8-4ce2-a5b5-3683a58f08e8")
+	)
+	(fp_line
+		(start -5 5.35)
+		(end -5 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "400ca9fd-6c05-4398-8721-10f819882560")
+	)
+	(fp_line
+		(start 5 -5.35)
+		(end 5 5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1962f44-2981-4fc9-8a35-e3e850ca5cc4")
+	)
+	(fp_line
+		(start 5 5.35)
+		(end -5 5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f105b992-181e-4ce1-ab7e-13ba8be1b45d")
+	)
+	(fp_line
+		(start -2 -4.32)
+		(end -2 4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4736aad3-67b8-4b85-b583-af16e4407f3c")
+	)
+	(fp_line
+		(start 1 -4.32)
+		(end -2 -4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9dc451c6-e263-471a-a543-0e9110251873")
+	)
+	(fp_line
+		(start 1 -4.32)
+		(end 2 -3.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f2ca0ad1-a831-4f68-8f21-14386425c6c1")
+	)
+	(fp_line
+		(start 2 4.32)
+		(end -2 4.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d388b310-4877-44d9-a294-a1148e6753b9")
+	)
+	(fp_line
+		(start 2 4.32)
+		(end 2 -3.32)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c1a26ebc-eaf8-4608-b706-676cf0ebaf4e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c36ea60c-61b3-485b-883f-f53075b25d8e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 3.625 -3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "55ac6f0b-4824-43da-ad3f-5739b0f51e28")
+	)
+	(pad "3" smd rect
+		(at 3.625 1.25)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f777f104-97aa-419f-b129-d624ebbacc6d")
+	)
+	(pad "4" smd rect
+		(at 3.625 3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "9268f93a-afdc-47df-a281-bd6b0a234b8b")
+	)
+	(pad "5" smd rect
+		(at -3.625 3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0c7433c6-f95c-492a-b0c7-8a9737bc41d9")
+	)
+	(pad "6" smd rect
+		(at -3.625 1.25)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bedbd0fc-22b5-44fd-a3bc-674db33507af")
+	)
+	(pad "8" smd rect
+		(at -3.625 -3.75)
+		(size 2.25 1.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c69aa1f3-5063-49cc-80e2-8268e75a6a39")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/PH9572.XXXNL.STEP"
+		(offset
+			(xyz -4.5 6.25 -0.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

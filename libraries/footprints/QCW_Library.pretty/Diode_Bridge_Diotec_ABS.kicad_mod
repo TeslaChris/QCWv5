@@ -1,0 +1,238 @@
+(footprint "Diode_Bridge_Diotec_ABS"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMD diode bridge ABS (Diotec), see https://diotec.com/tl_files/diotec/files/pdf/datasheets/abs2.pdf")
+	(tags "ABS MBLS")
+	(property "Reference" "REF**"
+		(at -2.878 3.536 180)
+		(layer "F.SilkS")
+		(uuid "883146fa-55f7-420c-88e2-5fe37fb950ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ABS6"
+		(at 0 3.7 180)
+		(layer "F.Fab")
+		(uuid "84530251-efbd-4b14-acab-4318f943e72b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Diode_SMD:Diode_Bridge_Diotec_ABS"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a3846c3d-1e56-467e-972b-876ecc4a239b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/abs2.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33cbfe37-cc62-4abe-86af-3d38a4749e9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Miniature Glass Passivated Single-Phase Surface Mount Bridge Rectifiers, 420V Vrms, 0.8A If, ABS SMD package"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7436ade-8b11-4878-934d-3606b72eda37")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 2.3 -2.61)
+		(end -3 -2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce7b1ccb-0bc6-42bb-b0c4-f499c8d42877")
+	)
+	(fp_line
+		(start 2.3 2.6)
+		(end -2.3 2.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7f94e12-60d7-44ce-b1e6-f37981b03dc7")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 -2.61) (xy -3.78 -2.61) (xy -3.5 -2.89) (xy -3.5 -2.61)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "292e78f7-e224-4be2-91fc-e84e4628dc6c")
+	)
+	(fp_line
+		(start -3.72 -2.75)
+		(end -3.72 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eab9e1ed-1850-4e7a-b8d8-2fb2e416e338")
+	)
+	(fp_line
+		(start -3.72 -2.75)
+		(end 3.73 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0dd28dd6-c4d1-48e4-8851-e0e50389dcfa")
+	)
+	(fp_line
+		(start 3.73 2.75)
+		(end -3.72 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "58443862-2de5-4a13-905b-470e126d81af")
+	)
+	(fp_line
+		(start 3.73 2.75)
+		(end 3.73 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f44e8951-40b3-4aea-b8b1-4ddd3dbb9d7a")
+	)
+	(fp_line
+		(start -2.2 -2)
+		(end -2.2 2.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d57f66fa-9fe4-41e6-9f25-667a1a2b01dc")
+	)
+	(fp_line
+		(start -2.2 2.5)
+		(end 2.2 2.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "63c8fddb-4334-4e77-994a-d8dd62809d36")
+	)
+	(fp_line
+		(start -1.8 -2.5)
+		(end -2.2 -2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd57a7a5-f3f4-45ba-9e06-8b8a64c24c08")
+	)
+	(fp_line
+		(start 2.2 -2.5)
+		(end -1.8 -2.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "75a6088d-4030-481f-ae65-1c6934f70974")
+	)
+	(fp_line
+		(start 2.2 2.5)
+		(end 2.2 -2.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "daa38bfc-84e7-48ae-a8ca-17cb0f8e9467")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.065 180)
+		(layer "F.Fab")
+		(uuid "9f329dcc-8cae-4993-94f7-fcc0b661c967")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.975 -2)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "301a3a3c-7b63-4a5a-9627-2310e01081bc")
+	)
+	(pad "2" smd rect
+		(at -2.975 2)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d1ddf474-d476-48ac-9626-00b4a3ceac68")
+	)
+	(pad "3" smd rect
+		(at 2.975 2)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "4cd73e44-0d7c-4cb4-8d8c-69e9f91d9e8c")
+	)
+	(pad "4" smd rect
+		(at 2.975 -2)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "a62812a7-c71b-4ef5-bd80-83b2c723b134")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/Diode_Bridge_Diotec_ABS.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,230 @@
+(footprint "L_Axial_L29.9mm_D14.0mm_P38.00mm_Horizontal_Vishay_IHA-105"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Inductor, Axial series, Axial, Horizontal, pin pitch=38mm, , length*diameter=29.85*13.97mm^2, Vishay, IHA-105, http://www.vishay.com/docs/34014/iha.pdf")
+	(tags "Inductor Axial series Axial Horizontal pin pitch 38mm  length 29.85mm diameter 13.97mm Vishay IHA-105")
+	(property "Reference" "REF**"
+		(at 2.602969 2.544116 90)
+		(layer "F.SilkS")
+		(uuid "c38c6957-a4fd-49aa-a374-895394821ce2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "744710615"
+		(at 19 8.105 360)
+		(layer "F.Fab")
+		(uuid "63d1503c-b73d-41ef-a546-dcc5c1c2f171")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Inductor_THT:L_Axial_L29.9mm_D14.0mm_P38.00mm_Horizontal_Vishay_IHA-105"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a2b2e27-ec30-49ba-9d4e-a9cbc2c24c1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c720b77f-ec07-408f-a806-95bb580d66be")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductor with ferrite core"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5be221b-f862-40e6-84a4-71d5eeb36315")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 34.045 7.105)
+		(end 34.045 -7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e27a895-46d5-4c90-bcca-065995e4711a")
+	)
+	(fp_line
+		(start 34.045 -7.105)
+		(end 3.955 -7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e8e5307d-0912-45e0-8f6a-256c4ac2f199")
+	)
+	(fp_line
+		(start 3.955 7.105)
+		(end 34.045 7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "050b40a8-14f5-4d7b-8079-d353400503ba")
+	)
+	(fp_line
+		(start 3.955 -7.105)
+		(end 3.955 7.105)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "572c111e-11b4-4828-af5f-a470c1a6ae6e")
+	)
+	(fp_line
+		(start 34.192417 -7.231128)
+		(end 34.192417 7.248872)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fd1b8ab2-416d-4cdb-b5b2-35e0fc63f267")
+	)
+	(fp_line
+		(start 34.192417 -7.231128)
+		(end 3.761028 -7.23817)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "92397035-8337-45af-98d5-4a1cfa8fcb9f")
+	)
+	(fp_line
+		(start 3.761028 7.24183)
+		(end 34.192417 7.248872)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f45e2343-7e5f-479a-a7b7-48cca230c617")
+	)
+	(fp_line
+		(start 3.761028 -7.23817)
+		(end 3.761028 7.24183)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db97fe3b-c990-4491-aed5-5dcea7f8fd58")
+	)
+	(fp_line
+		(start 33.925 6.985)
+		(end 33.925 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58d89166-18ff-4209-9742-69ee9b4d3f8f")
+	)
+	(fp_line
+		(start 33.925 -6.985)
+		(end 4.075 -6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e3ac7c39-ce1f-40a1-a3a5-71f37d58c384")
+	)
+	(fp_line
+		(start 4.075 6.985)
+		(end 33.925 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1f95f0c-5317-48dc-8f92-3d107d9c35af")
+	)
+	(fp_line
+		(start 4.075 -6.985)
+		(end 4.075 6.985)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2f79570-5a94-4144-8b6e-a16c1a809591")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 19 0 360)
+		(layer "F.Fab")
+		(uuid "583e939e-1275-44fa-85df-6a2b136054e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 6.517911 -5.955884 180)
+		(size 4.5 3.5)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4285714286)
+		(uuid "3fd49df1-e55a-48ec-a227-4b187fac5b6c")
+	)
+	(pad "2" thru_hole roundrect
+		(at 31.417911 6.044116 180)
+		(size 4.5 3.5)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4285714286)
+		(uuid "be6bf6d8-102f-419d-99be-83234e76299b")
+	)
+	(model "${KIPRJMOD}/../../libraries/3dmodels/QCW/744710615_Download_STP_744710615_rev1.stp"
+		(offset
+			(xyz 19 0 7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

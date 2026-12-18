@@ -1,0 +1,320 @@
+(footprint "Diode_Bridge_Vishay_GBU"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Vishay GBU rectifier package, 5.08mm pitch, see http://www.vishay.com/docs/88606/g3sba20.pdf")
+	(tags "Vishay GBU rectifier diode bridge")
+	(property "Reference" "REF**"
+		(at 7.7 3.3 360)
+		(layer "F.SilkS")
+		(uuid "a477e6c0-62f4-46fb-b745-4277269a99f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GBU810-G"
+		(at 7.100002 -2.5 360)
+		(layer "F.Fab")
+		(uuid "3dd9f844-c3ec-42a0-8e31-5d807fd3cc93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Diode_THT:Diode_Bridge_Vishay_GBU"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4ee91526-cf66-4f5f-872c-05cda1315d28")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.comchiptech.com/admin/files/product/GBU8005-G%20Thru905457.%20GBU810-G%20RevD.pdf"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "303b38cf-3f0f-4e24-b660-910c05fd8abb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Single-Phase Bridge Rectifier, 700V Vrms, 8.0A If, GBU package"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "311ea15d-7cac-4639-89a6-26ed1c5b089b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 18.800001 -1.199999)
+		(end 18.799999 2.399998)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "824ab979-9585-4a8b-823d-4b16ae73f821")
+	)
+	(fp_line
+		(start 18.799999 2.399998)
+		(end -3.5 2.399999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b66ff20e-529a-4d5c-b522-88f72b4e916b")
+	)
+	(fp_line
+		(start 16.800002 -1.200002)
+		(end 18.800001 -1.199999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "468a17c7-d225-450c-8a40-b768aa5fa013")
+	)
+	(fp_line
+		(start 11.700002 -1.2)
+		(end 13.700001 -1.200001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8de82d4c-ce24-4dbf-9abe-4e604102feea")
+	)
+	(fp_line
+		(start 6.700002 -1.2)
+		(end 8.600001 -1.200002)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "db9df72f-8d2e-4fa8-ba1f-6a76087dea66")
+	)
+	(fp_line
+		(start 1.999999 -1.199998)
+		(end 3.5 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c29b423-32bd-4cce-8779-31582aca6659")
+	)
+	(fp_line
+		(start -0.299999 2.4)
+		(end -0.300002 1.900002)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78da08dc-9605-4221-b0e1-3886a8ec2f82")
+	)
+	(fp_line
+		(start -3.5 2.399999)
+		(end -3.500001 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d768450b-88bc-4c61-9949-e6fd9b82dc70")
+	)
+	(fp_line
+		(start -3.500001 -1.2)
+		(end -2.000001 -1.200001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1b5dfaa4-b78f-4745-bf60-3fa2a4ff75e4")
+	)
+	(fp_line
+		(start 18.949998 -1.85)
+		(end 18.95 2.549998)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "094c1e30-a282-4a89-95ad-d0fd0eb69d89")
+	)
+	(fp_line
+		(start 18.949998 -1.85)
+		(end -3.649999 -1.850001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e21ce72a-914c-4aed-ac0a-902e8a61fbb9")
+	)
+	(fp_line
+		(start -3.65 2.549998)
+		(end 18.95 2.549998)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99427e69-3d10-43b5-9a9b-447decefbcd1")
+	)
+	(fp_line
+		(start -3.65 2.549998)
+		(end -3.649999 -1.850001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "01202973-4640-4426-bc67-eb130ee92179")
+	)
+	(fp_line
+		(start 18.700001 2.299999)
+		(end -2.5 2.299999)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1bda0fe3-14f4-4ce9-8388-6b3cc016d3df")
+	)
+	(fp_line
+		(start 18.7 -1.1)
+		(end 18.700001 2.299999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "937ce4f0-d052-46e0-97a6-ce5ef1f06821")
+	)
+	(fp_line
+		(start -0.299999 2.299998)
+		(end -0.3 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "732ed4b2-954f-49a9-9567-30ef394b6691")
+	)
+	(fp_line
+		(start -2.5 2.299999)
+		(end -3.399998 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c4d281cb-1505-43e1-966e-42673f28184f")
+	)
+	(fp_line
+		(start -3.399998 1.3)
+		(end -3.400001 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e5bbc8f6-e85d-4a6f-83bc-cbe2a3c0010b")
+	)
+	(fp_line
+		(start -3.400001 -1.1)
+		(end 18.7 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dfa4669b-fb11-414e-a6b5-2a15cdd0d595")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 7.650001 0.6 360)
+		(layer "F.Fab")
+		(uuid "32edd5f6-bf4d-44ba-b067-1a0c1a2f53bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.6 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2345806f-f5fc-436b-8cbe-33a841ec53f3")
+	)
+	(pad "2" thru_hole roundrect
+		(at 5.08 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.6 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "2b13cba2-a7d7-4137-8836-2d3f3e392054")
+	)
+	(pad "3" thru_hole roundrect
+		(at 10.159999 0.000002 180)
+		(size 2.5 4.5)
+		(drill oval 1.6 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "8a93bbd0-78c5-47ef-8176-c6de71700db0")
+	)
+	(pad "4" thru_hole roundrect
+		(at 15.240001 0 180)
+		(size 2.5 4.5)
+		(drill oval 1.6 3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "9f4a1bfc-61d6-4a97-b1c1-76932e59ebc5")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Diode_THT.3dshapes/Diode_Bridge_Vishay_GBU.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
